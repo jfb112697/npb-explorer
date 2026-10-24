@@ -8,12 +8,46 @@ import { buildNpbSeasons } from '../src/lib/comps/npb-adapter.ts'
 import { MODEL_CONFIG } from '../src/lib/comps/config.ts'
 import { buildProfiles } from '../src/lib/comps/profiles.ts'
 import { fitDistributionScale } from '../src/lib/comps/distance.ts'
-import { calibrateHistorical } from '../src/lib/comps/rank.ts'
+import { calibrateCrossLeague } from '../src/lib/comps/rank.ts'
 import { buildNpbCompInputs } from './npb-comp-inputs.mjs'
 import { ROOT, writeJson } from './lib.mjs'
 
 const OUTPUT = join(ROOT, 'public', 'data', 'comps')
 const DISTRIBUTIONS = ['sprayDistribution', 'pitchMixDistribution']
+const MAX_ASSET_BYTES = 20 * 1024 * 1024
+
+function writeDataset(name, dataset) {
+  const { profiles, ...metadata } = dataset
+  const shards = []
+  let current = []
+  let bytes = 0
+  const flush = () => {
+    if (!current.length) return
+    const shard = `${name}-${shards.length}.json`
+    writeJson(join(OUTPUT, shard), { modelVersion: dataset.modelVersion, profiles: current })
+    assert(statSync(join(OUTPUT, shard)).size <= MAX_ASSET_BYTES)
+    shards.push(shard)
+    current = []
+    bytes = 0
+  }
+  for (const profile of profiles) {
+    const size = Buffer.byteLength(JSON.stringify(profile)) + 1
+    if (current.length && bytes + size > MAX_ASSET_BYTES) flush()
+    current.push(profile)
+    bytes += size
+  }
+  flush()
+  writeJson(join(OUTPUT, `${name}.json`), { ...metadata, shards })
+  return [`${name}.json`, ...shards]
+}
+
+function readDataset(name) {
+  const index = JSON.parse(readFileSync(join(OUTPUT, `${name}.json`), 'utf8'))
+  const parts = index.shards.map(shard => JSON.parse(readFileSync(join(OUTPUT, shard), 'utf8')))
+  for (const part of parts) assert.equal(part.modelVersion, index.modelVersion)
+  const { shards: _shards, ...metadata } = index
+  return { ...metadata, profiles: parts.flatMap(part => part.profiles) }
+}
 
 function canonical(value) {
   if (Array.isArray(value)) return value.map(canonical)
@@ -50,9 +84,16 @@ function rawInputFiles(npbMeta, mlbSources) {
   return [...new Set(files)].sort()
 }
 
-async function modelVersion(files) {
+async function modelVersion(files, calibration) {
   const hash = createHash('sha256')
-  hash.update(JSON.stringify(canonical(MODEL_CONFIG)))
+  hash.update(JSON.stringify(canonical({
+    config: MODEL_CONFIG,
+    calibration: {
+      queryLeague: calibration.queryLeague,
+      candidateLeague: calibration.candidateLeague,
+      throughSeason: calibration.throughSeason,
+    },
+  })))
   for (const file of files) {
     hash.update(relative(ROOT, file).split(sep).join('/'))
     for await (const chunk of createReadStream(file)) hash.update(chunk)
@@ -125,9 +166,9 @@ assert.equal(npbProfiles.length + mlbProfiles.length, profiles.length)
 
 MODEL_CONFIG.distributionScales = Object.fromEntries(DISTRIBUTIONS.map(key => [key, fitDistributionScale(mlbProfiles, key)]))
 validateConfig(MODEL_CONFIG)
-console.time('Historical calibration')
-const calibration = calibrateHistorical(mlbProfiles, MODEL_CONFIG)
-console.timeEnd('Historical calibration')
+console.time('Historical NPB-to-MLB calibration')
+const calibration = calibrateCrossLeague(npbProfiles, mlbProfiles, MODEL_CONFIG, { throughSeason: 2025 })
+console.timeEnd('Historical NPB-to-MLB calibration')
 assert(calibration.nearestDistances.length >= 30)
 assert(calibration.strong < calibration.usable)
 assert(calibration.usable < calibration.noComp)
@@ -136,7 +177,7 @@ assert(calibration.nearestDistances.every(Number.isFinite))
 const npbMeta = JSON.parse(readFileSync(join(ROOT, 'public', 'data', 'meta.json'), 'utf8'))
 const mlbSources = JSON.parse(readFileSync(join(ROOT, '.cache', 'mlb', 'sources.json'), 'utf8'))
 console.time('Source hash')
-const version = await modelVersion(rawInputFiles(npbMeta, mlbSources))
+const version = await modelVersion(rawInputFiles(npbMeta, mlbSources), calibration)
 console.timeEnd('Source hash')
 const model = {
   ...MODEL_CONFIG,
@@ -153,13 +194,15 @@ assert.equal(npbDataset.modelVersion, model.version)
 assert.equal(mlbDataset.modelVersion, model.version)
 
 writeJson(join(OUTPUT, 'model.json'), model)
-writeJson(join(OUTPUT, 'npb.json'), npbDataset)
-writeJson(join(OUTPUT, 'mlb.json'), mlbDataset)
+const npbFiles = writeDataset('npb', npbDataset)
+const mlbFiles = writeDataset('mlb', mlbDataset)
 const writtenModel = JSON.parse(readFileSync(join(OUTPUT, 'model.json'), 'utf8'))
-const writtenNpb = JSON.parse(readFileSync(join(OUTPUT, 'npb.json'), 'utf8'))
-const writtenMlb = JSON.parse(readFileSync(join(OUTPUT, 'mlb.json'), 'utf8'))
+const writtenNpb = readDataset('npb')
+const writtenMlb = readDataset('mlb')
 assert.equal(writtenNpb.modelVersion, writtenModel.version)
 assert.equal(writtenMlb.modelVersion, writtenModel.version)
+assert.deepEqual(writtenNpb, npbDataset)
+assert.deepEqual(writtenMlb, mlbDataset)
 validateConfig(writtenModel)
 validateProfiles([...writtenNpb.profiles, ...writtenMlb.profiles])
 console.log(JSON.stringify({
@@ -174,5 +217,5 @@ console.log(JSON.stringify({
     noComp: calibration.noComp,
   },
   distributionScales: MODEL_CONFIG.distributionScales,
-  bytes: Object.fromEntries(['model', 'npb', 'mlb'].map(name => [name, statSync(join(OUTPUT, `${name}.json`)).size])),
+  bytes: Object.fromEntries([...npbFiles, ...mlbFiles, 'model.json'].map(name => [name, statSync(join(OUTPUT, name)).size])),
 }, null, 2))

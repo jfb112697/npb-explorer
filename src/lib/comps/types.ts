@@ -68,7 +68,15 @@ export interface ModelConfig {
 export interface CompModel extends ModelConfig {
   version: string
   generated: string
-  calibration: { nearestDistances: number[]; strong: number; usable: number; noComp: number }
+  calibration: {
+    queryLeague: LeagueId
+    candidateLeague: LeagueId
+    throughSeason: number
+    nearestDistances: number[]
+    strong: number
+    usable: number
+    noComp: number
+  }
   sources: Record<string, string>
 }
 

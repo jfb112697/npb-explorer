@@ -166,3 +166,35 @@ export function calibrateHistorical(
     noComp: quantileSorted(nearestDistances, 0.90),
   }
 }
+
+export function calibrateCrossLeague(
+  profiles: HitterProfile[],
+  candidates: HitterProfile[],
+  config: ModelConfig,
+  { minimumQueries = 30, throughSeason }: { minimumQueries?: number; throughSeason: number },
+) {
+  const regularCandidates = candidates.filter(profile => profile.pa >= MIN_REGULAR_PA)
+  const distances: number[] = []
+  for (const query of profiles.filter(profile => profile.pa >= MIN_REGULAR_PA && profile.season <= throughSeason)) {
+    let nearest = Number.POSITIVE_INFINITY
+    for (const candidate of regularCandidates) {
+      if (candidate.league === query.league) continue
+      const comparison = compareProfiles(query, candidate, config)
+      if (comparison.eligible && comparison.distance !== null) nearest = Math.min(nearest, comparison.distance)
+    }
+    if (Number.isFinite(nearest)) distances.push(nearest)
+  }
+  if (distances.length < minimumQueries) {
+    throw new Error(`Cross-league calibration requires ${minimumQueries} queries; received ${distances.length}.`)
+  }
+  const nearestDistances = distances.sort((a, b) => a - b)
+  return {
+    queryLeague: 'NPB',
+    candidateLeague: 'MLB',
+    throughSeason,
+    nearestDistances,
+    strong: quantileSorted(nearestDistances, 0.25),
+    usable: quantileSorted(nearestDistances, 0.60),
+    noComp: quantileSorted(nearestDistances, 0.90),
+  } as const
+}

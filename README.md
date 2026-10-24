@@ -44,7 +44,7 @@ The deployed browser app reads only static JSON; it does not call MLB services l
 
 - `scripts/build-data.mjs` decodes the play-by-play result codes and writes the NPB JSON. Its detail output includes pitch-family PA in `SeasonDetail.vs` through the `PitchGroupLine.pa` field.
 - `scripts/fetch-mlb.mjs` retrieves and validates the aggregate MLB Stats API and Baseball Savant inputs.
-- `scripts/build-comps.mjs` builds `public/data/comps/model.json`, `npb.json`, and `mlb.json`: emitted model configuration and calibration, normalized NPB profiles, and normalized MLB profiles with search metadata.
+- `scripts/build-comps.mjs` builds `public/data/comps/model.json` plus NPB/MLB index files and size-bounded profile shards. The indexes carry model versions and MLB search metadata; the browser loads shards in parallel and reassembles the profiles. Shards stay below Cloudflare's per-asset limit.
 - `src/lib/comps` contains the shared adapters, profile pipeline, distance model, ranking, and static-data loaders. `/comps/methodology` documents the formulas and limitations.
 - `src/lib/stats.ts` defines every stat: formula, format, direction and tooltip text.
 - `scripts/seager.mjs` fits the NPB SEAGER decision model; see [method and checks](docs/seager.md).

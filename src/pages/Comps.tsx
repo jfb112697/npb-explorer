@@ -177,12 +177,12 @@ export default function Comps() {
                         <div className="comp-results" data-testid="comp-results">
                           <CompCard row={best} title="Best MLB comp" name={mlbNames.get(best.playerId) ?? `MLB player ${best.playerId}`}
                             team={data.mlb.teams[String(best.profile.teamId)]?.abbr} model={data.model} testId="comp-best"
-                            selected={manualCandidate?.playerId === best.playerId && manualCandidate.season === best.season} noClose={noClose} />
+                            selected={manualCandidate?.playerId === best.playerId && manualCandidate.season === best.season} />
                           <div className="comp-alternates" aria-label="Alternate MLB comps">
                             {top.slice(1).map((row, index) => (
                               <CompCard key={profileKey(row.profile)} row={row} title={`Alternate ${index + 1}`}
                                 name={mlbNames.get(row.playerId) ?? `MLB player ${row.playerId}`} team={data.mlb.teams[String(row.profile.teamId)]?.abbr}
-                                model={data.model} testId={`comp-alternate-${index}`} noClose={noClose}
+                                model={data.model} testId={`comp-alternate-${index}`}
                                 selected={manualCandidate?.playerId === row.playerId && manualCandidate.season === row.season}
                                 onSelect={() => chooseCandidate(row.profile)} />
                             ))}
@@ -251,7 +251,7 @@ export default function Comps() {
   )
 }
 
-function CompCard({ row, title, name, team, model, testId, selected, noClose, onSelect }: {
+function CompCard({ row, title, name, team, model, testId, selected, onSelect }: {
   row: RankedCandidate
   title: string
   name: string
@@ -259,7 +259,6 @@ function CompCard({ row, title, name, team, model, testId, selected, noClose, on
   model: CompModel
   testId: string
   selected: boolean
-  noClose: boolean
   onSelect?: () => void
 }) {
   const assessment = assessDistance(row.distance, row.comparison.coverage, model)
@@ -269,7 +268,6 @@ function CompCard({ row, title, name, team, model, testId, selected, noClose, on
       <span className="comp-card-kicker">{title}</span>
       <strong className="comp-card-name">{name}</strong>
       <span className="comp-card-meta">{row.season} · {team ?? 'MLB'} · {primaryRole(row.profile)} · {row.profile.pa} PA</span>
-      {noClose && <span className="comp-partial">Partial-profile illustration</span>}
       <span className="comp-distance">{distance(row.distance)}</span>
       <span className="comp-assessment" data-assessment={assessment}>{assessment}</span>
       <span className="comp-card-detail">Empirical reference: {formatPercentile(referencePercentile(row.distance, model))} · lower is closer</span>

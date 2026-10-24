@@ -4,7 +4,7 @@ import { batValues, buildLeague, fldValues, pitValues, runValues, STAT, type Lea
 import type { Category, Meta, PlayerDetail, PlayerInfo, SeasonFile, SeasonRow, Values } from './types'
 
 const cache = new Map<string, Promise<unknown>>()
-function load<T>(path: string): Promise<T> {
+export function load<T>(path: string): Promise<T> {
   let p = cache.get(path)
   if (!p) {
     p = fetch(`${import.meta.env.BASE_URL}data/${path}`).then((r) => {

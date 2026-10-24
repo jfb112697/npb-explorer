@@ -345,7 +345,6 @@ button.comp-card:hover { border-color: var(--accent); }
 .comp-assessment { display: inline-flex; border-radius: 99px; padding: 2px 9px; background: var(--surface-2); color: var(--ink-2); font-size: 12px; font-weight: 700; }
 .comp-assessment[data-assessment='Strong'] { background: color-mix(in srgb, #0b8f7c 18%, var(--surface)); }
 .comp-assessment[data-assessment='Weak'], .comp-assessment[data-assessment='No close comp'] { background: color-mix(in srgb, #e3a008 20%, var(--surface)); }
-.comp-partial { color: var(--hot); font-size: 12px; font-weight: 700; }
 .comp-stability { margin-top: 8px; padding-top: 9px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 12px; }
 .comp-manual-result { margin-top: 18px; }
 .comp-pair-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px 20px; flex-wrap: wrap; padding-top: 16px; border-top: 1px solid var(--line); }
