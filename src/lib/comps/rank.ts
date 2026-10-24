@@ -46,8 +46,7 @@ function mulberry32(seed: number) {
   }
 }
 
-export function seededBlockMultipliers(seed: string, config: ModelConfig) {
-  const random = mulberry32(fnv1a(seed))
+function generateBlockMultipliers(random: () => number, config: ModelConfig) {
   const multipliers = {} as Record<BlockKey, number>
   for (const block of config.blocks) {
     const first = Math.max(random(), Number.EPSILON)
@@ -56,6 +55,10 @@ export function seededBlockMultipliers(seed: string, config: ModelConfig) {
     multipliers[block.key] = Math.exp(0.20 * normal)
   }
   return multipliers
+}
+
+export function seededBlockMultipliers(seed: string, config: ModelConfig) {
+  return generateBlockMultipliers(mulberry32(fnv1a(seed)), config)
 }
 
 function sortedVariedRows(
@@ -85,16 +88,13 @@ export function rankProfiles(
   })
 
   const unperturbed = [...rows].sort((a, b) => a.distance - b.distance)
-  for (const [index, row] of unperturbed.entries()) {
-    row.rank = index + 1
-    row.ranks.push(row.rank)
-    row.distances.push(row.distance)
-  }
+  for (const [index, row] of unperturbed.entries()) row.rank = index + 1
 
   const selections = new Map<number, number>()
   const seed = `NPB:${target.playerId}:${target.season}`
+  const random = mulberry32(fnv1a(seed))
   for (let variation = 0; variation < variations; variation++) {
-    const multipliers = seededBlockMultipliers(`${seed}:${variation}`, config)
+    const multipliers = generateBlockMultipliers(random, config)
     const ranked = sortedVariedRows(target, rows, config, multipliers)
     const selectedPlayers = new Set<number>()
     for (const [index, { row, distance }] of ranked.entries()) {
@@ -113,8 +113,8 @@ export function rankProfiles(
     distance: row.distance,
     profile: row.profile,
     comparison: row.comparison,
-    medianRank: median(row.ranks),
-    medianDistance: median(row.distances),
+    medianRank: variations > 0 ? median(row.ranks) : row.rank,
+    medianDistance: variations > 0 ? median(row.distances) : row.distance,
     top5Stability: variations > 0 ? (selections.get(row.profile.playerId) ?? 0) / variations : 0,
   } satisfies RankedCandidate)).sort((a, b) => a.medianRank - b.medianRank || a.medianDistance - b.medianDistance)
 
