@@ -216,7 +216,7 @@ function CompWorkflow() {
                     <button className="btn" type="button" onClick={() => set({ mlb: null, mlbSeason: null })}>Reset to best comp</button>
                   </div>
                   {selectionError && <p className="notice comp-notice" role="alert">{selectionError}</p>}
-                  {requestedMlb && !manualCandidate && (
+                  {requestedMlb > 0 && !manualCandidate && (
                     <p className="notice comp-notice">That MLB player is not in the comp data. Search for another hitter or reset to the best comp.</p>
                   )}
                   {manualCandidate && explanation && (
