@@ -150,14 +150,7 @@ function distributionPrior(prior: DistributionPrior, season: number) {
   return { prior: prior.seasonPriors[season] ?? prior.prior, kappa: prior.kappa }
 }
 
-export function buildProfiles(seasons: HitterSeason[]): ProfileWithMetadata[] {
-  const grouped = new Map<string, HitterSeason>()
-  for (const season of seasons) {
-    if (season.pa <= 0 || !season.roles.some(role => role.position !== 'P')) continue
-    grouped.set(`${season.league}:${season.playerId}:${season.season}`, season)
-  }
-  const eligible = [...grouped.values()]
-  const fitted = fitReliability(eligible)
+function normalizeSeasons(eligible: HitterSeason[], fitted: FittedReliability) {
   const posteriors = new Map<HitterSeason, PosteriorMap>()
   for (const season of eligible) {
     const values: PosteriorMap = {}
@@ -190,7 +183,7 @@ export function buildProfiles(seasons: HitterSeason[]): ProfileWithMetadata[] {
     return pool
   }
 
-  const normalized = eligible.map(source => {
+  return eligible.map(source => {
     const values: NormalizedSeason['values'] = {}
     const distributions: NormalizedSeason['distributions'] = {}
     const metadata: ProfileMetadata['referencePools'] = {}
@@ -237,19 +230,41 @@ export function buildProfiles(seasons: HitterSeason[]): ProfileWithMetadata[] {
     }
     return { source, values, distributions, referencePools: metadata }
   })
+}
 
-  const byPlayer = new Map<string, NormalizedSeason[]>()
-  for (const season of normalized) {
-    const key = `${season.source.league}:${season.source.playerId}`
-    const playerSeasons = byPlayer.get(key) ?? []
-    playerSeasons.push(season)
-    byPlayer.set(key, playerSeasons)
+export function buildProfiles(seasons: HitterSeason[]): ProfileWithMetadata[] {
+  const grouped = new Map<string, HitterSeason>()
+  for (const season of seasons) {
+    if (season.pa <= 0 || (season.roles.length > 0 && season.roles.every(role => role.position === 'P'))) continue
+    grouped.set(`${season.league}:${season.playerId}:${season.season}`, season)
   }
-
+  const eligible = [...grouped.values()]
+  const reliability = new Map<number, FittedReliability>()
+  const fittedAsOf = (asOfSeason: number) => {
+    const cached = reliability.get(asOfSeason)
+    if (cached) return cached
+    const fitted = fitReliability(eligible.filter(season => season.season <= asOfSeason))
+    reliability.set(asOfSeason, fitted)
+    return fitted
+  }
+  const asOfSeasons = [...new Set(eligible.map(season => season.season))].sort((a, b) => a - b)
   const profiles: ProfileWithMetadata[] = []
-  for (const playerSeasons of byPlayer.values()) {
-    playerSeasons.sort((a, b) => a.source.season - b.source.season)
-    for (let index = 0; index < playerSeasons.length; index++) {
+  for (const asOfSeason of asOfSeasons) {
+    const permissible = eligible.filter(season => season.season <= asOfSeason)
+    const fitted = fittedAsOf(asOfSeason)
+    const normalized = normalizeSeasons(permissible, fitted)
+    const byPlayer = new Map<string, NormalizedSeason[]>()
+    for (const season of normalized) {
+      const key = `${season.source.league}:${season.source.playerId}`
+      const playerSeasons = byPlayer.get(key) ?? []
+      playerSeasons.push(season)
+      byPlayer.set(key, playerSeasons)
+    }
+
+    for (const playerSeasons of byPlayer.values()) {
+      playerSeasons.sort((a, b) => a.source.season - b.source.season)
+      const index = playerSeasons.findIndex(season => season.source.season === asOfSeason)
+      if (index < 0) continue
       const current = playerSeasons[index]
       const trailing = playerSeasons.slice(Math.max(0, index - 2), index + 1).reverse()
       const baseWeight = trailing.reduce((sum, _, row) => sum + RECENCY_WEIGHTS[row], 0)
