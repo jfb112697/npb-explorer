@@ -76,7 +76,7 @@ export interface ArsenalPitch {
   /** Run value, positive is good for the pitcher. */
   rv?: number
 }
-export interface PitchGroupLine { n: number; sw: number; wh: number; ab: number; h: number; tb: number; k: number; rv?: number }
+export interface PitchGroupLine { n: number; sw: number; wh: number; ab: number; h: number; tb: number; k: number; pa: number; rv?: number }
 export interface SeasonDetail {
   /** Flat triples: x, y, code. code = kind * 2 + (1 if it was an air out). */
   spray?: number[]
