@@ -470,24 +470,27 @@ export async function buildMlbData(): Promise<MlbAdapterData> {
       addValue(values, 'goAo', bat.goao, (b.go ?? 0) + (b.ao ?? 0))
 
       const families = {
-        FB: { pitches: 0, runValue: 0, pa: 0, paSlg: 0 },
-        BR: { pitches: 0, runValue: 0, pa: 0, paSlg: 0 },
-        OS: { pitches: 0, runValue: 0, pa: 0, paSlg: 0 },
+        FB: { pitches: 0, runValue: 0, slgPa: 0, paSlg: 0 },
+        BR: { pitches: 0, runValue: 0, slgPa: 0, paSlg: 0 },
+        OS: { pitches: 0, runValue: 0, slgPa: 0, paSlg: 0 },
       }
       for (const pitchRow of pitch.get(playerId) ?? []) {
         const family = PITCH_FAMILIES[String(pitchRow.pitch_type)]
         if (!family) continue
         const pitches = finite(pitchRow.pitches) ?? 0
         const familyPa = finite(pitchRow.pa) ?? 0
+        const slg = finite(pitchRow.slg)
         families[family].pitches += pitches
         families[family].runValue += finite(pitchRow.run_value) ?? 0
-        families[family].pa += familyPa
-        families[family].paSlg += familyPa * (finite(pitchRow.slg) ?? 0)
+        if (slg !== null) {
+          families[family].slgPa += familyPa
+          families[family].paSlg += familyPa * slg
+        }
       }
       for (const [family, rvKey, slgKey] of [['FB', 'fbRv100', 'fbSlg'], ['BR', 'brRv100', 'brSlg'], ['OS', 'osRv100', 'osSlg']] as const) {
         const group = families[family]
         addValue(values, rvKey, group.pitches > 0 ? group.runValue * 100 / group.pitches : null, group.pitches)
-        addValue(values, slgKey, group.pa > 0 ? group.paSlg / group.pa : null, group.pa)
+        addValue(values, slgKey, group.slgPa > 0 ? group.paSlg / group.slgPa : null, group.slgPa)
       }
       const pitchMix = [families.FB.pitches, families.BR.pitches, families.OS.pitches]
       if (pitchMix.reduce((sum, count) => sum + count, 0) > 0) distributions.pitchMixDistribution = { counts: pitchMix }

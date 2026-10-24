@@ -182,7 +182,7 @@ export async function buildNpbSeasons(inputs: NpbCompInputs): Promise<NpbHitterS
         const group = detail?.vs?.[family]
         pitchMix.push(group?.n ?? 0)
         addValue(values, rvKey, group && group.n > 0 && group.rv !== undefined ? group.rv * 100 / group.n : null, group?.n ?? 0)
-        addValue(values, slgKey, group && group.ab > 0 ? group.tb / group.ab : group && group.pa > 0 ? 0 : null, group?.pa ?? 0)
+        addValue(values, slgKey, group && group.ab > 0 ? group.tb / group.ab : null, group?.pa ?? 0)
       }
       if (pitchMix.reduce((sum, count) => sum + count, 0) > 0) distributions.pitchMixDistribution = { counts: pitchMix }
 
