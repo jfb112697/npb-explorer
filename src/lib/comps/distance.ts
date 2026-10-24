@@ -9,6 +9,7 @@ import type {
   Explanation,
   FeatureDef,
   FeatureDistance,
+  FeatureKey,
   HitterProfile,
   ModelConfig,
   NormalizedFeature,
@@ -27,6 +28,21 @@ interface FeatureValue {
   candidate: NormalizedFeature | null
   targetText: string
   candidateText: string
+}
+
+export function fitDistributionScale(profiles: HitterProfile[], key: FeatureKey) {
+  const rows = profiles.filter(profile => profile.pa >= 250 && profile.distributions[key]).sort((a, b) =>
+    a.season - b.season || a.playerId - b.playerId,
+  )
+  const distances = []
+  for (let index = 0; index < rows.length; index++) {
+    let other = index + 1
+    while (other < rows.length && rows[other].playerId === rows[index].playerId) other++
+    if (other >= rows.length) break
+    distances.push(jensenShannon(rows[index].distributions[key]!.shares, rows[other].distributions[key]!.shares))
+  }
+  if (distances.length === 0) throw new Error(`No MLB pairs available for ${key}.`)
+  return Math.max(1e-6, median(distances) / (2 / Math.sqrt(Math.PI)))
 }
 
 const CORE_BLOCKS = [

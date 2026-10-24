@@ -6,8 +6,8 @@ import { join, relative, sep } from 'node:path'
 import { buildMlbData } from '../src/lib/comps/mlb-adapter.ts'
 import { buildNpbSeasons } from '../src/lib/comps/npb-adapter.ts'
 import { MODEL_CONFIG } from '../src/lib/comps/config.ts'
-import { jensenShannon, median } from '../src/lib/comps/normalize.ts'
 import { buildProfiles } from '../src/lib/comps/profiles.ts'
+import { fitDistributionScale } from '../src/lib/comps/distance.ts'
 import { calibrateHistorical } from '../src/lib/comps/rank.ts'
 import { buildNpbCompInputs } from './npb-comp-inputs.mjs'
 import { ROOT, writeJson } from './lib.mjs'
@@ -58,23 +58,6 @@ async function modelVersion(files) {
     for await (const chunk of createReadStream(file)) hash.update(chunk)
   }
   return `overall-1-${hash.digest('hex').slice(0, 12)}`
-}
-
-function distributionScale(profiles, key) {
-  const rows = profiles.filter(profile => profile.pa >= 250 && profile.distributions[key]).sort((a, b) =>
-    a.season - b.season || a.playerId - b.playerId,
-  )
-  const distances = []
-  for (let index = 0; index < rows.length; index++) {
-    let other = index + 1
-    while (other < rows.length && rows[other].playerId === rows[index].playerId) other++
-    if (other >= rows.length) break
-    distances.push(jensenShannon(rows[index].distributions[key].rawShares, rows[other].distributions[key].rawShares))
-  }
-  assert(distances.length > 0, `No MLB pairs available for ${key}.`)
-  const scale = Math.max(1e-6, median(distances) / (2 / Math.sqrt(Math.PI)))
-  assert(Number.isFinite(scale) && scale > 0)
-  return scale
 }
 
 function validateConfig(config) {
@@ -140,7 +123,7 @@ const npbProfiles = profiles.filter(profile => profile.league === 'NPB')
 const mlbProfiles = profiles.filter(profile => profile.league === 'MLB')
 assert.equal(npbProfiles.length + mlbProfiles.length, profiles.length)
 
-MODEL_CONFIG.distributionScales = Object.fromEntries(DISTRIBUTIONS.map(key => [key, distributionScale(mlbProfiles, key)]))
+MODEL_CONFIG.distributionScales = Object.fromEntries(DISTRIBUTIONS.map(key => [key, fitDistributionScale(mlbProfiles, key)]))
 validateConfig(MODEL_CONFIG)
 console.time('Historical calibration')
 const calibration = calibrateHistorical(mlbProfiles, MODEL_CONFIG)

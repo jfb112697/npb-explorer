@@ -62,9 +62,9 @@ function primaryPosition(season: HitterSeason) {
   return [...season.roles].sort((a, b) => b.innings - a.innings || b.games - a.games)[0]?.position ?? null
 }
 
-function posterior(raw: RawValue, prior: FeaturePrior | undefined): Posterior | null {
+function posterior(raw: RawValue, prior: FeaturePrior | undefined, season: number): Posterior | null {
   if (!prior || prior.kind === 'distribution' || raw.n <= 0 || !Number.isFinite(raw.value)) return null
-  if (prior.kind === 'rate') return betaPosterior(raw, prior)
+  if (prior.kind === 'rate') return betaPosterior(raw, { ...prior, p0: prior.seasonP0[season] ?? prior.p0 })
   if (prior.kind === 'continuous') return normalPosterior(raw, prior)
   return { value: raw.value, se: 0, rel: prior.rel }
 }
@@ -157,7 +157,7 @@ function normalizeSeasons(eligible: HitterSeason[], fitted: FittedReliability) {
     for (const feature of FEATURES) {
       const raw = season.values[feature.key]
       if (!raw) continue
-      const value = posterior(raw, fitted[season.league][feature.key])
+      const value = posterior(raw, fitted[season.league][feature.key], season.season)
       if (value) values[feature.key] = value
     }
     posteriors.set(season, values)

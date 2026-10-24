@@ -11,6 +11,7 @@ import type {
 export interface RatePrior {
   kind: 'rate'
   p0: number
+  seasonP0: Record<number, number>
   kappa: number
   betweenVariance: number
 }
@@ -144,9 +145,15 @@ function fitRate(values: Observation[]): RatePrior | null {
     0,
   ) / weight
   const betweenVariance = moments.variance - samplingVariance
+  const seasonP0: Record<number, number> = {}
+  for (const season of new Set(values.map(value => value.season))) {
+    const seasonMoments = weightedMeanVariance(values.filter(value => value.season === season))
+    if (seasonMoments) seasonP0[season] = seasonMoments.mean
+  }
   return {
     kind: 'rate',
     p0: moments.mean,
+    seasonP0,
     kappa: moments.mean * (1 - moments.mean) / Math.max(betweenVariance, 1e-8),
     betweenVariance: Math.max(0, betweenVariance),
   }

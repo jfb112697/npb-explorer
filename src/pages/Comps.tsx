@@ -1,12 +1,12 @@
 import { useMemo, useState, type ReactNode } from 'react'
-import { Link, useLocation, useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { ContributionChart } from '../components/CompChart'
 import { MlbPlayerSearch } from '../components/MlbPlayerSearch'
 import { PlayerSearch } from '../components/PlayerSearch'
 import { Panel, Select, Status } from '../components/ui'
 import { usePlayers } from '../lib/data'
 import { MIN_FALLBACK_PA, MIN_REGULAR_PA } from '../lib/comps/config'
-import { useCompData, useCompModel } from '../lib/comps/data'
+import { useCompData } from '../lib/comps/data'
 import { assessDistance, explainPair } from '../lib/comps/distance'
 import type { CompModel, Comparison, HitterProfile, RankedCandidate } from '../lib/comps/types'
 import { useRankings } from '../lib/comps/useRankings'
@@ -42,11 +42,6 @@ function primaryRole(profile: HitterProfile) {
 }
 
 export default function Comps() {
-  const { pathname } = useLocation()
-  return pathname.endsWith('/methodology') ? <CompMethodology /> : <CompWorkflow />
-}
-
-function CompWorkflow() {
   const [params, setParams] = useSearchParams()
   const [selectionError, setSelectionError] = useState<string>()
   const comp = useCompData()
@@ -310,38 +305,6 @@ function BlockSummary({ comparison }: { comparison: Comparison }) {
     <div className="comp-block-grid">
       <section><h3>Strongest matching blocks</h3><ul className="comp-block-list">{renderBlocks(strongest)}</ul></section>
       <section><h3>Largest disagreements</h3><ul className="comp-block-list">{renderBlocks(disagreements)}</ul></section>
-    </div>
-  )
-}
-
-function CompMethodology() {
-  const { data: model, loading, error } = useCompModel()
-  return (
-    <div className="page page-narrow">
-      <header className="page-head">
-        <h1>Profile similarity, not a projection</h1>
-        <p className="lede">MLB comps compare hitting profiles. They do not predict future performance, playing time, or success after a move between leagues.</p>
-      </header>
-      <Status loading={loading} error={error}>
-        {model && (
-          <>
-            <p className="muted">Model version {model.version} · Generated {model.generated}</p>
-            <Panel title="Data and candidate pool">
-              <p>Automatic recommendations rank eligible MLB hitter seasons with at least {MIN_REGULAR_PA} PA. Manual inspection also permits the {MIN_FALLBACK_PA}–{MIN_REGULAR_PA - 1} PA small-sample fallback. Batting side, defensive-role compatibility, and common-feature coverage are eligibility gates.</p>
-            </Panel>
-            <Panel title="Distance and missing data">
-              <p>Distances compare normalized, reliability-adjusted features within nine blocks. Only features available for both hitters are compared; missing values are never replaced with league average. Coverage is reported separately, and lower distance means closer.</p>
-            </Panel>
-            <Panel title="Calibration and stability">
-              <p>Strong, Usable, Weak, and No close comp thresholds come from historical nearest-neighbor distances: {distance(model.calibration.strong)}, {distance(model.calibration.usable)}, and {distance(model.calibration.noComp)}. Recommendations are re-ranked across {model.variations} model-weight variations; stability is sensitivity to those weights, not sampling confidence.</p>
-            </Panel>
-            <Panel title="Why the bars have signs">
-              <p>Signed feature bars compare this pair with the target-specific typical eligible comparison. Left bars are closer than typical and right bars are farther than typical. The typical distance plus all signed contributions equals the final distance.</p>
-            </Panel>
-            <p><Link className="btn" to="/comps">Find MLB comps</Link></p>
-          </>
-        )}
-      </Status>
     </div>
   )
 }
