@@ -18,7 +18,7 @@ function load<T>(path: string): Promise<T> {
 }
 
 export interface Loaded<T> { data?: T; error?: string; loading: boolean }
-function useLoad<T>(path: string | null): Loaded<T> {
+export function useLoad<T>(path: string | null): Loaded<T> {
   const [state, setState] = useState<{ path: string | null; data?: T; error?: string }>({ path: null })
   useEffect(() => {
     if (!path) return

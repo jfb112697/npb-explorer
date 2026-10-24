@@ -279,7 +279,7 @@ function processGame(rows) {
       pp.vn++; pp.vs += v; if (v > pp.vmax) pp.vmax = v
       if (pt === '31') { pp.fbn++; pp.fbs += v }
     }
-    const vg = (rb.d.vs[group] ??= { n: 0, sw: 0, wh: 0, ab: 0, h: 0, tb: 0, k: 0, ...newRv(1) })
+    const vg = (rb.d.vs[group] ??= { n: 0, sw: 0, wh: 0, ab: 0, h: 0, tb: 0, k: 0, pa: 0, ...newRv(1) })
     vg.n++; if (swing) vg.sw++; if (whiff) vg.wh++
 
     // Location heatmaps (10 x 10 cells over the 200 x 250 plot; the zone is the middle 6 x 6)
@@ -328,7 +328,7 @@ function processGame(rows) {
     addLine((rb.d.sb[ph] ??= newLine()), pr)
     addLine((rp.d.sp[bh] ??= newLine()), pr)
     if (!NO_AB.has(pr)) { a.ab++; vg.ab++ }
-    a.pa++
+    a.pa++; vg.pa++
     if (bases4) { a.h++; a.tb += bases4; vg.h++; vg.tb += bases4 }
     if (K.has(pr)) { a.k++; vg.k++ }
 
