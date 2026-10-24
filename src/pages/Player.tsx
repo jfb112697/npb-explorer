@@ -96,6 +96,7 @@ export default function Player() {
         {hasBat && hasPit && (
           <Segmented label="Role" value={view} onChange={(v) => set({ view: v })} options={[{ value: 'bat', label: 'As a hitter' }, { value: 'pit', label: 'As a pitcher' }]} />
         )}
+        {hasBat && <Link className="btn" to={`/comps?npb=${pid}&season=${seasonNo}`}>Find MLB comp</Link>}
         <Link className="btn" to={`/compare?p=${pid}-${seasonNo}&view=${view}`}>Compare with another player</Link>
       </div>
 

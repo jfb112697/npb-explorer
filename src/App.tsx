@@ -4,6 +4,7 @@ import { PlayerSearch } from './components/PlayerSearch'
 import { Segmented } from './components/ui'
 import { SettingsProvider, useSettings } from './lib/settings'
 import Compare from './pages/Compare'
+import Comps from './pages/Comps'
 import Glossary from './pages/Glossary'
 import Home from './pages/Home'
 import Leaders from './pages/Leaders'
@@ -29,6 +30,7 @@ function Shell() {
           <nav aria-label="Main">
             <NavLink to="/leaders">Leaderboards</NavLink>
             <NavLink to="/compare">Compare</NavLink>
+            <NavLink to="/comps">MLB comps</NavLink>
             <NavLink to="/teams">Teams</NavLink>
             <NavLink to="/glossary">Primer</NavLink>
           </nav>
@@ -51,6 +53,8 @@ function Shell() {
           <Route path="/leaders" element={<Leaders />} />
           <Route path="/player/:id" element={<Player />} />
           <Route path="/compare" element={<Compare />} />
+          <Route path="/comps" element={<Comps />} />
+          <Route path="/comps/methodology" element={<Comps />} />
           <Route path="/teams" element={<Teams />} />
           <Route path="/glossary" element={<Glossary />} />
           <Route path="*" element={<div className="page"><header className="page-head"><h1>Page not found</h1></header><p className="empty">That address does not match anything here. <Link to="/">Go to the home page</Link>.</p></div>} />
