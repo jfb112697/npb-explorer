@@ -4,6 +4,7 @@ import { PlayerSearch } from './components/PlayerSearch'
 import { Segmented } from './components/ui'
 import { SettingsProvider, useSettings } from './lib/settings'
 import Compare from './pages/Compare'
+import CompMethod from './pages/CompMethod'
 import Comps from './pages/Comps'
 import Glossary from './pages/Glossary'
 import Home from './pages/Home'
@@ -54,7 +55,7 @@ function Shell() {
           <Route path="/player/:id" element={<Player />} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/comps" element={<Comps />} />
-          <Route path="/comps/methodology" element={<Comps />} />
+          <Route path="/comps/methodology" element={<CompMethod />} />
           <Route path="/teams" element={<Teams />} />
           <Route path="/glossary" element={<Glossary />} />
           <Route path="*" element={<div className="page"><header className="page-head"><h1>Page not found</h1></header><p className="empty">That address does not match anything here. <Link to="/">Go to the home page</Link>.</p></div>} />
@@ -66,6 +67,7 @@ function Shell() {
           <a href="https://github.com/armstjc/Nippon-Baseball-Data-Repository" target="_blank" rel="noreferrer">https://github.com/armstjc/Nippon-Baseball-Data-Repository</a>
         </p>
         <p>An unofficial fan project, not affiliated with NPB or its clubs. Player names and photos are from npb.jp. <Link to="/glossary#method">How the numbers are built</Link></p>
+        <p>MLB comp data comes from the MLB Stats API and Baseball Savant. This project is not affiliated with MLB. <Link to="/comps/methodology">How MLB comps work</Link></p>
       </footer>
     </>
   )
