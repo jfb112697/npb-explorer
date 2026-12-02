@@ -40,6 +40,7 @@ const TEAMS_Q = `query { central: teams(leagueKind: CENTRAL_LEAGUE) { id shortNa
 const ROSTER_Q = `query R($teamId: TeamID!) { players(teamId: $teamId) { id useName positionInContract } }`
 const PERF_Q = `query P($id: PlayerID!) { player(id: $id) { detail { performance { maxPerformance {
   averageExitVelocity averageLaunchAngle hardHitPercentage barrelPercentage averageSwingSpeed maxSprintSpeed
+  maxThrowVelocity averageThrowVelocity
 } } } } }`
 
 const existing = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : { fetched: null, players: [] }
@@ -61,6 +62,7 @@ for (const team of teams) {
         id: p.id, name: p.useName, team: team.shortName, teamId: TEAM_MAP[team.shortName], pos: p.positionInContract,
         ev: num(m.averageExitVelocity), la: num(m.averageLaunchAngle), hh: num(m.hardHitPercentage),
         bar: num(m.barrelPercentage), sws: num(m.averageSwingSpeed), spr: num(m.maxSprintSpeed),
+        mtv: num(m.maxThrowVelocity), atv: num(m.averageThrowVelocity),
       })
     } catch (e) {
       console.error(`  ${p.useName}: ${e.message}`)

@@ -22,7 +22,7 @@ completed source responses are cached locally to make later builds incremental.
 | --- | --- |
 | `npm run data:fetch` | Downloads box scores and play-by-play from the data repository's GitHub releases into `.cache/raw`. Skips files that have not changed. |
 | `npm run data:names` | Matches players to npb.jp for English names, headshots and bio details. Writes `data/names.json` (committed). Responses are cached in `.cache/npb`. |
-| `npm run data:tracking` | Optional separate refresh of NPB+ Hawk-Eye season tracking aggregates (exit velocity, launch angle, hard-hit, barrel, swing and max sprint speed) from the NPB+ GraphQL API. Writes `data/tracking-<year>.json` (committed). |
+| `npm run data:tracking` | Optional separate refresh of NPB+ Hawk-Eye season tracking aggregates (exit velocity, launch angle, hard-hit, barrel, swing and max sprint speed, max and average throw velocity) from the NPB+ GraphQL API. Writes `data/tracking-<year>.json` (committed). |
 | `npm run data:build` | Aggregates NPB inputs into `public/data` (about 28 MB across 1,550 small files). Takes about two minutes. When `data/tracking-<year>.json` exists for a season, the measured tracking values are merged into that season’s file. No modeled expected stats: xwOBA needs per-batted-ball data, which NPB does not publish. |
 | `npm run data:mlb` | Downloads MLB Stats API and Baseball Savant aggregate inputs by season into `.cache/mlb`. Completed seasons are reused; current-season responses are refreshed. |
 | `npm run data:comps` | Adapts both leagues to a common schema, applies park adjustment, shrinkage, normalization and calibration, and writes static comp JSON under `public/data/comps`. |

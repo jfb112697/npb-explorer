@@ -19,11 +19,13 @@ const jpNames = Object.fromEntries(Object.entries(names).map(([pid, n]) => [pid,
 
 // Joins NPB+ Hawk-Eye season tracking aggregates (data/tracking-<year>.json, written by
 // scripts/tracking.mjs) to the season data by player name and patches the measured values
-// (EV, LA, hard-hit, barrel, swing speed, max sprint speed) into the season JSON.
-// No modeled stats: the feed is season-wide aggregates, so expected stats like xwOBA
-// are deliberately not computed.
+// (EV, LA, hard-hit, barrel, swing speed, max sprint speed, max/average throw velocity)
+// into the season JSON. The batted-ball values need a real sample; speed and throw values
+// stand on their own. No modeled stats: the feed is season-wide aggregates, so expected
+// stats like xwOBA are deliberately not computed.
 function patchTracking(seasonPath, trackingPath, jpByPid) {
-  const tracking = JSON.parse(readFileSync(trackingPath, 'utf8')).players.filter((p) => p.ev != null)
+  const tracking = JSON.parse(readFileSync(trackingPath, 'utf8')).players
+    .filter((p) => p.ev != null || p.mtv != null)
   const file = JSON.parse(readFileSync(seasonPath, 'utf8'))
   const byName = new Map()
   for (const [pid, jp] of Object.entries(jpByPid)) {
@@ -40,13 +42,18 @@ function patchTracking(seasonPath, trackingPath, jpByPid) {
 
   let patched = 0
   for (const { t, row } of joined) {
-    if (t.la == null || t.hh == null || t.bar == null) continue
     const b = row.b
     const bbe = (b.ab ?? 0) - (b.so ?? 0) + (b.sf ?? 0)
-    if (bbe < 30) continue
-    row.tr = {
-      ev: t.ev, la: t.la, hh: t.hh / 100, bar: t.bar / 100, sws: t.sws ?? null, spr: t.spr ?? null,
+    const tr = {}
+    if (t.ev != null && t.la != null && t.hh != null && t.bar != null && bbe >= 30) {
+      Object.assign(tr, { ev: t.ev, la: t.la, hh: t.hh / 100, bar: t.bar / 100 })
     }
+    if (t.sws != null) tr.sws = t.sws
+    if (t.spr != null) tr.spr = t.spr
+    if (t.mtv != null) tr.mtv = t.mtv
+    if (t.atv != null) tr.atv = t.atv
+    if (!Object.keys(tr).length) continue
+    row.tr = tr
     patched++
   }
 

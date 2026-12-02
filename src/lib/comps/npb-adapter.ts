@@ -169,8 +169,8 @@ export async function buildNpbSeasons(inputs: NpbCompInputs): Promise<NpbHitterS
       const battedBalls = contact
       addValue(values, 'ev', row.tr?.ev, battedBalls)
       addValue(values, 'la', row.tr?.la, battedBalls)
-      addValue(values, 'hardHit', row.tr?.hh, battedBalls, row.tr ? row.tr.hh * battedBalls : undefined)
-      addValue(values, 'barrel', row.tr?.bar, battedBalls, row.tr ? row.tr.bar * battedBalls : undefined)
+      addValue(values, 'hardHit', row.tr?.hh, battedBalls, row.tr?.hh != null ? row.tr.hh * battedBalls : undefined)
+      addValue(values, 'barrel', row.tr?.bar, battedBalls, row.tr?.bar != null ? row.tr.bar * battedBalls : undefined)
       addValue(values, 'batSpeed', row.tr?.sws, swings)
       const spray = [b.pl ?? 0, b.ce ?? 0, b.op ?? 0]
       if (spray.reduce((sum, count) => sum + count, 0) > 0) distributions.sprayDistribution = { counts: spray }

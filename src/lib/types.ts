@@ -1,13 +1,16 @@
 export type Counts = Record<string, number>
 
-/** NPB+ Hawk-Eye season tracking aggregates, joined at build time. hh/bar are fractions; spr is km/h. */
+/** NPB+ Hawk-Eye season tracking aggregates, joined at build time. hh/bar are fractions; speed and throw values are km/h. */
 export interface TrackingRow {
-  ev: number
-  la: number
-  hh: number
-  bar: number
+  ev?: number
+  la?: number
+  hh?: number
+  bar?: number
   sws?: number
   spr?: number
+  /** Max and average speed of throws in the field. Pitches are measured separately. */
+  mtv?: number
+  atv?: number
 }
 
 /** One player's regular-season counts, as written by scripts/build-data.mjs. */

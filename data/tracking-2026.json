@@ -12,7 +12,9 @@
    "hh": 47,
    "bar": 15.2,
    "sws": 118.1,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 137.3,
+   "atv": 121.2
   },
   {
    "id": 65,
@@ -25,7 +27,9 @@
    "hh": 32.2,
    "bar": 2.5,
    "sws": 111.5,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 160.8,
+   "atv": 149.0
   },
   {
    "id": 254,
@@ -38,7 +42,9 @@
    "hh": 30.8,
    "bar": 0,
    "sws": 112.2,
-   "spr": 28.5
+   "spr": 28.5,
+   "mtv": 118.6,
+   "atv": 105.6
   },
   {
    "id": 21,
@@ -51,7 +57,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 127.8,
+   "atv": 121.2
   },
   {
    "id": 836,
@@ -64,7 +72,9 @@
    "hh": 19,
    "bar": 0.5,
    "sws": 108.1,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 158.5,
+   "atv": 131.3
   },
   {
    "id": 67,
@@ -77,7 +87,9 @@
    "hh": 36.9,
    "bar": 7.2,
    "sws": 111.5,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 123.6,
+   "atv": 120.1
   },
   {
    "id": 37,
@@ -90,7 +102,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 97.5,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 119.6,
+   "atv": 95.6
   },
   {
    "id": 34,
@@ -103,7 +117,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 43.6,
-   "spr": 27.8
+   "spr": 27.8,
+   "mtv": 124.1,
+   "atv": 117.3
   },
   {
    "id": 1906,
@@ -116,7 +132,9 @@
    "hh": 31.9,
    "bar": 1.4,
    "sws": 104.9,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 145.0,
+   "atv": 141.1
   },
   {
    "id": 246,
@@ -129,7 +147,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 126.5,
+   "atv": 111.2
   },
   {
    "id": 53,
@@ -142,7 +162,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 99.1,
-   "spr": 27.6
+   "spr": 27.6,
+   "mtv": 127.5,
+   "atv": 122.6
   },
   {
    "id": 865,
@@ -155,7 +177,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.8,
+   "atv": 98.2
   },
   {
    "id": 26,
@@ -168,7 +192,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 69.7,
+   "atv": null
   },
   {
    "id": 62,
@@ -181,7 +207,9 @@
    "hh": 30.1,
    "bar": 6.5,
    "sws": 111.5,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 125.4,
+   "atv": 107.3
   },
   {
    "id": 577,
@@ -194,7 +222,9 @@
    "hh": 35.7,
    "bar": 14.3,
    "sws": 110.6,
-   "spr": 26.4
+   "spr": 26.4,
+   "mtv": 124.4,
+   "atv": 117.2
   },
   {
    "id": 2194,
@@ -207,7 +237,9 @@
    "hh": 28.3,
    "bar": 1.1,
    "sws": 109,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 130.7,
+   "atv": 126.2
   },
   {
    "id": 58,
@@ -220,7 +252,9 @@
    "hh": 37,
    "bar": 2.2,
    "sws": 106.2,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 142.4,
+   "atv": 123.9
   },
   {
    "id": 35,
@@ -233,7 +267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 120.1,
+   "atv": 115.9
   },
   {
    "id": 59,
@@ -246,7 +282,9 @@
    "hh": 13.5,
    "bar": 0,
    "sws": 104.4,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 136.8,
+   "atv": 124.7
   },
   {
    "id": 20,
@@ -259,7 +297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1880,
@@ -272,7 +312,9 @@
    "hh": 27.7,
    "bar": 3.2,
    "sws": 109.9,
-   "spr": 32.6
+   "spr": 32.6,
+   "mtv": 152.6,
+   "atv": 141.0
   },
   {
    "id": 77,
@@ -285,7 +327,9 @@
    "hh": 44.3,
    "bar": 4.1,
    "sws": 104.6,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 147.4,
+   "atv": 127.5
   },
   {
    "id": 2839,
@@ -298,7 +342,9 @@
    "hh": 6.2,
    "bar": 0,
    "sws": 84.7,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 118.6,
+   "atv": 107.7
   },
   {
    "id": 23,
@@ -311,7 +357,9 @@
    "hh": 11.5,
    "bar": 0,
    "sws": 100.4,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 113.1,
+   "atv": 103.2
   },
   {
    "id": 55,
@@ -324,7 +372,9 @@
    "hh": 37.6,
    "bar": 8,
    "sws": 108.1,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 135.3,
+   "atv": 124.6
   },
   {
    "id": 559,
@@ -337,7 +387,9 @@
    "hh": 27.8,
    "bar": 22.2,
    "sws": 116.2,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 131.8,
+   "atv": 128.6
   },
   {
    "id": 70,
@@ -350,7 +402,9 @@
    "hh": 34.7,
    "bar": 1.4,
    "sws": 105.4,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 143.7,
+   "atv": 128.9
   },
   {
    "id": 82,
@@ -363,7 +417,9 @@
    "hh": 31.8,
    "bar": 6,
    "sws": 110.4,
-   "spr": 33
+   "spr": 33,
+   "mtv": 157.2,
+   "atv": 145.6
   },
   {
    "id": 40,
@@ -376,7 +432,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": 20.3
+   "spr": 20.3,
+   "mtv": 109.6,
+   "atv": 98.7
   },
   {
    "id": 811,
@@ -389,7 +447,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 92.2,
-   "spr": 28.9
+   "spr": 28.9,
+   "mtv": 104.8,
+   "atv": null
   },
   {
    "id": 17,
@@ -402,7 +462,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.3,
+   "atv": 110.9
   },
   {
    "id": 3725,
@@ -415,7 +477,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 76.6,
-   "spr": 23.6
+   "spr": 23.6,
+   "mtv": 128.1,
+   "atv": null
   },
   {
    "id": 3728,
@@ -428,7 +492,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 82.2,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 115.4,
+   "atv": 114.4
   },
   {
    "id": 2201,
@@ -441,7 +507,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 49,
@@ -454,7 +522,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 100.4,
-   "spr": 30
+   "spr": 30,
+   "mtv": 121.2,
+   "atv": 89.2
   },
   {
    "id": 2857,
@@ -467,7 +537,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 111.2,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 144.7,
+   "atv": 136.5
   },
   {
    "id": 16,
@@ -480,7 +552,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.0,
+   "atv": null
   },
   {
    "id": 30,
@@ -493,7 +567,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1879,
@@ -506,7 +582,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1878,
@@ -519,7 +597,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.9,
+   "atv": null
   },
   {
    "id": 2291,
@@ -532,7 +612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2177,
@@ -545,7 +627,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 72,
@@ -558,7 +642,9 @@
    "hh": 28.6,
    "bar": 4.8,
    "sws": 108,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 136.8,
+   "atv": 123.6
   },
   {
    "id": 2175,
@@ -571,7 +657,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 24,
@@ -584,7 +672,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 561,
@@ -597,7 +687,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2769,
@@ -610,7 +702,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 864,
@@ -623,7 +717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 93.7,
+   "atv": null
   },
   {
    "id": 80,
@@ -636,7 +732,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 109.8,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 113.3,
+   "atv": null
   },
   {
    "id": 2185,
@@ -649,7 +747,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1895,
@@ -662,7 +762,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2969,
@@ -675,7 +777,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 83.0,
+   "atv": null
   },
   {
    "id": 45,
@@ -688,7 +792,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 70.0,
+   "atv": null
   },
   {
    "id": 52,
@@ -701,7 +807,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1898,
@@ -714,7 +822,9 @@
    "hh": 45.5,
    "bar": 0,
    "sws": 123.6,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 112.3,
+   "atv": 112.2
   },
   {
    "id": 50,
@@ -727,7 +837,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1902,
@@ -740,7 +852,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 64,
@@ -753,7 +867,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3084,
@@ -766,7 +882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2169,
@@ -779,7 +897,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2166,
@@ -792,7 +912,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2965,
@@ -805,7 +927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 80.0,
+   "atv": 77.6
   },
   {
    "id": 1884,
@@ -818,7 +942,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 54,
@@ -831,7 +957,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1794,
@@ -844,7 +972,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 95.4,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 136.0,
+   "atv": 120.1
   },
   {
    "id": 1905,
@@ -857,7 +987,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1900,
@@ -870,7 +1002,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 39,
@@ -883,7 +1017,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 67.9,
+   "atv": null
   },
   {
    "id": 74,
@@ -896,7 +1032,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 107.7,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 90.4,
+   "atv": null
   },
   {
    "id": 2140,
@@ -909,7 +1047,9 @@
    "hh": 40.3,
    "bar": 8.8,
    "sws": 119.9,
-   "spr": 33
+   "spr": 33,
+   "mtv": 149.7,
+   "atv": 145.5
   },
   {
    "id": 3068,
@@ -922,7 +1062,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 32,
@@ -935,7 +1077,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 31,
@@ -948,7 +1092,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.6,
-   "spr": 25.6
+   "spr": 25.6,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 105,
@@ -961,7 +1107,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 48.0,
+   "atv": null
   },
   {
    "id": 870,
@@ -974,7 +1122,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2770,
@@ -987,7 +1137,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1886,
@@ -1000,7 +1152,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2099,
@@ -1013,7 +1167,9 @@
    "hh": 12,
    "bar": 0,
    "sws": 99.5,
-   "spr": 33.3
+   "spr": 33.3,
+   "mtv": 149.5,
+   "atv": 122.3
   },
   {
    "id": 810,
@@ -1026,7 +1182,9 @@
    "hh": 8.3,
    "bar": 0,
    "sws": 93.3,
-   "spr": 27.5
+   "spr": 27.5,
+   "mtv": 127.1,
+   "atv": 100.4
   },
   {
    "id": 14,
@@ -1039,7 +1197,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 99.1,
-   "spr": 20.4
+   "spr": 20.4,
+   "mtv": 116.2,
+   "atv": 95.0
   },
   {
    "id": 1885,
@@ -1052,7 +1212,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3185,
@@ -1065,7 +1227,9 @@
    "hh": 34.9,
    "bar": 2.3,
    "sws": 110.6,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 138.4,
+   "atv": 127.8
   },
   {
    "id": 1892,
@@ -1078,7 +1242,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2279,
@@ -1091,7 +1257,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 71,
@@ -1104,7 +1272,9 @@
    "hh": null,
    "bar": null,
    "sws": 91.1,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 128.1,
+   "atv": 125.2
   },
   {
    "id": 48,
@@ -1117,7 +1287,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 58.6,
+   "atv": null
   },
   {
    "id": 3013,
@@ -1130,7 +1302,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1896,
@@ -1143,7 +1317,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 47,
@@ -1156,7 +1332,9 @@
    "hh": 6.7,
    "bar": 0,
    "sws": 101.4,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 127.0,
+   "atv": 101.9
   },
   {
    "id": 1874,
@@ -1169,7 +1347,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 51,
@@ -1182,7 +1362,9 @@
    "hh": 28.2,
    "bar": 3.4,
    "sws": 111,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 133.3,
+   "atv": 124.1
   },
   {
    "id": 2092,
@@ -1195,7 +1377,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 100.3,
-   "spr": 25.3
+   "spr": 25.3,
+   "mtv": 76.8,
+   "atv": 69.8
   },
   {
    "id": 3682,
@@ -1208,7 +1392,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1883,
@@ -1221,7 +1407,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 56,
@@ -1234,7 +1422,9 @@
    "hh": 36.4,
    "bar": 9.1,
    "sws": 100.1,
-   "spr": 29.6
+   "spr": 29.6,
+   "mtv": 138.1,
+   "atv": 132.1
   },
   {
    "id": 2094,
@@ -1247,7 +1437,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1891,
@@ -1260,7 +1452,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 61,
@@ -1273,7 +1467,9 @@
    "hh": 7.1,
    "bar": 0,
    "sws": 104.8,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 136.6,
+   "atv": 125.7
   },
   {
    "id": 773,
@@ -1286,7 +1482,9 @@
    "hh": 26.7,
    "bar": 0,
    "sws": 98.8,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 112.5,
+   "atv": 93.5
   },
   {
    "id": 1882,
@@ -1299,7 +1497,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2799,
@@ -1312,7 +1512,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2273,
@@ -1325,7 +1527,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 586,
@@ -1338,7 +1542,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2984,
@@ -1351,7 +1557,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1903,
@@ -1364,7 +1572,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94.1,
-   "spr": 34.5
+   "spr": 34.5,
+   "mtv": 127.6,
+   "atv": 120.2
   },
   {
    "id": 191,
@@ -1377,7 +1587,9 @@
    "hh": 22.2,
    "bar": 0,
    "sws": 92.5,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 119.4,
+   "atv": 119.3
   },
   {
    "id": 188,
@@ -1390,7 +1602,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.6,
+   "atv": 102.5
   },
   {
    "id": 225,
@@ -1403,7 +1617,9 @@
    "hh": 17.2,
    "bar": 0,
    "sws": 96.9,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 155.5,
+   "atv": 130.7
   },
   {
    "id": 198,
@@ -1416,7 +1632,9 @@
    "hh": 10.5,
    "bar": 0,
    "sws": 107,
-   "spr": 30
+   "spr": 30,
+   "mtv": 119.9,
+   "atv": 114.4
   },
   {
    "id": 182,
@@ -1429,7 +1647,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 90,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 121.0,
+   "atv": 111.8
   },
   {
    "id": 2890,
@@ -1442,7 +1662,9 @@
    "hh": 24,
    "bar": 1.3,
    "sws": 110.7,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 132.3,
+   "atv": 128.1
   },
   {
    "id": 200,
@@ -1455,7 +1677,9 @@
    "hh": 16.4,
    "bar": 0.7,
    "sws": 100.3,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 139.7,
+   "atv": 127.6
   },
   {
    "id": 2826,
@@ -1468,7 +1692,9 @@
    "hh": 20.5,
    "bar": 2.6,
    "sws": 108.3,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 134.9,
+   "atv": 126.3
   },
   {
    "id": 181,
@@ -1481,7 +1707,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1955,
@@ -1494,7 +1722,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 106.9,
-   "spr": 24.5
+   "spr": 24.5,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 213,
@@ -1507,7 +1737,9 @@
    "hh": 33.8,
    "bar": 2.7,
    "sws": 112,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 144.2,
+   "atv": 136.2
   },
   {
    "id": 772,
@@ -1520,7 +1752,9 @@
    "hh": 43.5,
    "bar": 0,
    "sws": 107.8,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 107.7,
+   "atv": 107.2
   },
   {
    "id": 222,
@@ -1533,7 +1767,9 @@
    "hh": 29.2,
    "bar": 6.2,
    "sws": 112.3,
-   "spr": 26.1
+   "spr": 26.1,
+   "mtv": 99.0,
+   "atv": 93.3
   },
   {
    "id": 217,
@@ -1546,7 +1782,9 @@
    "hh": 27.8,
    "bar": 1.2,
    "sws": 102.5,
-   "spr": 32
+   "spr": 32,
+   "mtv": 144.2,
+   "atv": 131.8
   },
   {
    "id": 226,
@@ -1559,7 +1797,9 @@
    "hh": 28.6,
    "bar": 1.9,
    "sws": 104.3,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 154.0,
+   "atv": 145.2
   },
   {
    "id": 201,
@@ -1572,7 +1812,9 @@
    "hh": 21.4,
    "bar": 3.6,
    "sws": 107.7,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 124.7,
+   "atv": 118.0
   },
   {
    "id": 2037,
@@ -1585,7 +1827,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.3,
+   "atv": 106.2
   },
   {
    "id": 231,
@@ -1598,7 +1842,9 @@
    "hh": 28.8,
    "bar": 5.8,
    "sws": 109.1,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 149.0,
+   "atv": 145.3
   },
   {
    "id": 446,
@@ -1611,7 +1857,9 @@
    "hh": null,
    "bar": null,
    "sws": 111.7,
-   "spr": null
+   "spr": null,
+   "mtv": 127.0,
+   "atv": 122.1
   },
   {
    "id": 167,
@@ -1624,7 +1872,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 82.4,
+   "atv": 77.4
   },
   {
    "id": 2220,
@@ -1637,7 +1887,9 @@
    "hh": 29.5,
    "bar": 4.9,
    "sws": 108.6,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 140.8,
+   "atv": 121.2
   },
   {
    "id": 176,
@@ -1650,7 +1902,9 @@
    "hh": null,
    "bar": null,
    "sws": 10.1,
-   "spr": null
+   "spr": null,
+   "mtv": 119.7,
+   "atv": 106.2
   },
   {
    "id": 207,
@@ -1663,7 +1917,9 @@
    "hh": 28.6,
    "bar": 4.5,
    "sws": 108.3,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 150.6,
+   "atv": 123.8
   },
   {
    "id": 218,
@@ -1676,7 +1932,9 @@
    "hh": 36,
    "bar": 1.3,
    "sws": 110.2,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 146.1,
+   "atv": 133.4
   },
   {
    "id": 230,
@@ -1689,7 +1947,9 @@
    "hh": 25.8,
    "bar": 9.7,
    "sws": 116.7,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 119.4,
+   "atv": 112.0
   },
   {
    "id": 2966,
@@ -1702,7 +1962,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1607,
@@ -1715,7 +1977,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 166,
@@ -1728,7 +1992,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3724,
@@ -1741,7 +2007,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 175,
@@ -1754,7 +2022,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 96.6,
-   "spr": 24.8
+   "spr": 24.8,
+   "mtv": 112.8,
+   "atv": null
   },
   {
    "id": 180,
@@ -1767,7 +2037,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 90,
-   "spr": 26.8
+   "spr": 26.8,
+   "mtv": 93.3,
+   "atv": 85.5
   },
   {
    "id": 3717,
@@ -1780,7 +2052,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 124.6,
+   "atv": 87.9
   },
   {
    "id": 170,
@@ -1793,7 +2067,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2236,
@@ -1806,7 +2082,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 190,
@@ -1819,7 +2097,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.1,
+   "atv": null
   },
   {
    "id": 2230,
@@ -1832,7 +2112,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 99,
-   "spr": 27.1
+   "spr": 27.1,
+   "mtv": 91.9,
+   "atv": null
   },
   {
    "id": 192,
@@ -1845,7 +2127,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 102.7,
-   "spr": 28.8
+   "spr": 28.8,
+   "mtv": 117.3,
+   "atv": 117.2
   },
   {
    "id": 2254,
@@ -1858,7 +2142,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 227,
@@ -1871,7 +2157,9 @@
    "hh": 22.9,
    "bar": 1.4,
    "sws": 101.2,
-   "spr": 33.8
+   "spr": 33.8,
+   "mtv": 146.1,
+   "atv": 133.7
   },
   {
    "id": 221,
@@ -1884,7 +2172,9 @@
    "hh": 25.4,
    "bar": 4.1,
    "sws": 108,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 129.9,
+   "atv": 125.4
   },
   {
    "id": 2768,
@@ -1897,7 +2187,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 199,
@@ -1910,7 +2202,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 109.8,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 141.3,
+   "atv": 130.7
   },
   {
    "id": 203,
@@ -1923,7 +2217,9 @@
    "hh": 14.5,
    "bar": 0,
    "sws": 101.4,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 128.4,
+   "atv": 126.8
   },
   {
    "id": 1623,
@@ -1936,7 +2232,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2058,
@@ -1949,7 +2247,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 220,
@@ -1962,7 +2262,9 @@
    "hh": 34.8,
    "bar": 5.2,
    "sws": 108.5,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 132.4,
+   "atv": 120.4
   },
   {
    "id": 193,
@@ -1975,7 +2277,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2127,
@@ -1988,7 +2292,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3727,
@@ -2001,7 +2307,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 93.8,
+   "atv": null
   },
   {
    "id": 177,
@@ -2014,7 +2322,9 @@
    "hh": 11.1,
    "bar": 0,
    "sws": 95.8,
-   "spr": 29.6
+   "spr": 29.6,
+   "mtv": 105.4,
+   "atv": 84.2
   },
   {
    "id": 2018,
@@ -2027,7 +2337,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 113.3,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 126.7,
+   "atv": 109.3
   },
   {
    "id": 2056,
@@ -2040,7 +2352,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 179,
@@ -2053,7 +2367,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 21.5
+   "spr": 21.5,
+   "mtv": 111.0,
+   "atv": null
   },
   {
    "id": 173,
@@ -2066,7 +2382,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3120,
@@ -2079,7 +2397,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 186,
@@ -2092,7 +2412,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 205,
@@ -2105,7 +2427,9 @@
    "hh": 30.3,
    "bar": 0.9,
    "sws": 107.5,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 137.6,
+   "atv": 134.5
   },
   {
    "id": 202,
@@ -2118,7 +2442,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 206,
@@ -2131,7 +2457,9 @@
    "hh": 32.5,
    "bar": 6.2,
    "sws": 104.9,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 137.0,
+   "atv": 122.3
   },
   {
    "id": 2152,
@@ -2144,7 +2472,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3131,
@@ -2157,7 +2487,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 196,
@@ -2170,7 +2502,9 @@
    "hh": 6.7,
    "bar": 0,
    "sws": 96.6,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 126.2,
+   "atv": 118.3
   },
   {
    "id": 168,
@@ -2183,7 +2517,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.0,
+   "atv": null
   },
   {
    "id": 950,
@@ -2196,7 +2532,9 @@
    "hh": 20.8,
    "bar": 0,
    "sws": 105.9,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 117.8,
+   "atv": 110.4
   },
   {
    "id": 1015,
@@ -2209,7 +2547,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2189,
@@ -2222,7 +2562,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 89.3,
+   "atv": null
   },
   {
    "id": 208,
@@ -2235,7 +2577,9 @@
    "hh": 27.3,
    "bar": 1.1,
    "sws": 106.7,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 145.5,
+   "atv": 133.7
   },
   {
    "id": 2837,
@@ -2248,7 +2592,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 82.1,
-   "spr": 28.3
+   "spr": 28.3,
+   "mtv": 92.7,
+   "atv": 79.8
   },
   {
    "id": 1760,
@@ -2261,7 +2607,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 131.6,
+   "atv": null
   },
   {
    "id": 169,
@@ -2274,7 +2622,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94,
-   "spr": 20.2
+   "spr": 20.2,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 215,
@@ -2287,7 +2637,9 @@
    "hh": 17.2,
    "bar": 1.7,
    "sws": 102.5,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 105.9,
+   "atv": 102.0
   },
   {
    "id": 2295,
@@ -2300,7 +2652,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 102.5,
-   "spr": 28.3
+   "spr": 28.3,
+   "mtv": 95.8,
+   "atv": 72.4
   },
   {
    "id": 229,
@@ -2313,7 +2667,9 @@
    "hh": 43.9,
    "bar": 14.9,
    "sws": 110.4,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 150.8,
+   "atv": 133.3
   },
   {
    "id": 210,
@@ -2326,7 +2682,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 105.3,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 119.4,
+   "atv": 87.7
   },
   {
    "id": 185,
@@ -2339,7 +2697,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.6,
+   "atv": 111.2
   },
   {
    "id": 2017,
@@ -2352,7 +2712,9 @@
    "hh": 21.5,
    "bar": 5.1,
    "sws": 110.1,
-   "spr": 33.7
+   "spr": 33.7,
+   "mtv": 155.1,
+   "atv": 151.1
   },
   {
    "id": 2901,
@@ -2365,7 +2727,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2068,
@@ -2378,7 +2742,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 4460,
@@ -2391,7 +2757,9 @@
    "hh": 46.6,
    "bar": 12.6,
    "sws": 120.5,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 153.4,
+   "atv": 148.4
   },
   {
    "id": 948,
@@ -2404,7 +2772,9 @@
    "hh": 23.2,
    "bar": 1.8,
    "sws": 98.7,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 135.3,
+   "atv": 132.0
   },
   {
    "id": 146,
@@ -2417,7 +2787,9 @@
    "hh": 45.2,
    "bar": 11.6,
    "sws": 115.9,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 146.0,
+   "atv": 119.1
   },
   {
    "id": 163,
@@ -2430,7 +2802,9 @@
    "hh": 35.2,
    "bar": 2.2,
    "sws": 110.2,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 149.0,
+   "atv": 136.8
   },
   {
    "id": 130,
@@ -2443,7 +2817,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 137.3,
+   "atv": null
   },
   {
    "id": 136,
@@ -2456,7 +2832,9 @@
    "hh": 26.5,
    "bar": 2.4,
    "sws": 109.1,
-   "spr": 28.7
+   "spr": 28.7,
+   "mtv": 127.0,
+   "atv": 123.9
   },
   {
    "id": 3722,
@@ -2469,7 +2847,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 120.9,
+   "atv": 116.7
   },
   {
    "id": 155,
@@ -2482,7 +2862,9 @@
    "hh": 31.8,
    "bar": 2.5,
    "sws": 110.6,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 146.3,
+   "atv": 133.7
   },
   {
    "id": 15,
@@ -2495,7 +2877,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.6,
+   "atv": null
   },
   {
    "id": 135,
@@ -2508,7 +2892,9 @@
    "hh": 30,
    "bar": 3.3,
    "sws": 110.2,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 142.9,
+   "atv": 133.1
   },
   {
    "id": 2815,
@@ -2521,7 +2907,9 @@
    "hh": 41.2,
    "bar": 5.9,
    "sws": 101.7,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 135.2,
+   "atv": 124.6
   },
   {
    "id": 104,
@@ -2534,7 +2922,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 83.2,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 122.5,
+   "atv": 121.0
   },
   {
    "id": 159,
@@ -2547,7 +2937,9 @@
    "hh": 41.5,
    "bar": 4.6,
    "sws": 108.8,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 148.5,
+   "atv": 88.8
   },
   {
    "id": 560,
@@ -2560,7 +2952,9 @@
    "hh": 44,
    "bar": 8,
    "sws": 110.1,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 139.5,
+   "atv": 126.8
   },
   {
    "id": 120,
@@ -2573,7 +2967,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.1,
+   "atv": 105.3
   },
   {
    "id": 151,
@@ -2586,7 +2982,9 @@
    "hh": 7.7,
    "bar": 0,
    "sws": 105.3,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 123.0,
+   "atv": 116.2
   },
   {
    "id": 1033,
@@ -2599,7 +2997,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.1,
+   "atv": 107.7
   },
   {
    "id": 103,
@@ -2612,7 +3012,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 96.9,
+   "atv": null
   },
   {
    "id": 141,
@@ -2625,7 +3027,9 @@
    "hh": 20.6,
    "bar": 2.8,
    "sws": 106.5,
-   "spr": 32
+   "spr": 32,
+   "mtv": 140.5,
+   "atv": 129.6
   },
   {
    "id": 154,
@@ -2638,7 +3042,9 @@
    "hh": 36.4,
    "bar": 0,
    "sws": 104.1,
-   "spr": 32
+   "spr": 32,
+   "mtv": 136.8,
+   "atv": 128.3
   },
   {
    "id": 102,
@@ -2651,7 +3057,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.3,
+   "atv": 112.8
   },
   {
    "id": 2978,
@@ -2664,7 +3072,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 102.5,
-   "spr": 29.1
+   "spr": 29.1,
+   "mtv": 120.7,
+   "atv": 95.3
   },
   {
    "id": 162,
@@ -2677,7 +3087,9 @@
    "hh": 48.7,
    "bar": 12.2,
    "sws": 109.6,
-   "spr": 31
+   "spr": 31,
+   "mtv": 135.7,
+   "atv": 120.1
   },
   {
    "id": 124,
@@ -2690,7 +3102,9 @@
    "hh": 12.5,
    "bar": 0,
    "sws": 89.2,
-   "spr": 24
+   "spr": 24,
+   "mtv": 122.8,
+   "atv": 115.6
   },
   {
    "id": 152,
@@ -2703,7 +3117,9 @@
    "hh": 29.9,
    "bar": 4.2,
    "sws": 109,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 158.7,
+   "atv": 142.7
   },
   {
    "id": 604,
@@ -2716,7 +3132,9 @@
    "hh": 21.4,
    "bar": 0,
    "sws": 96.4,
-   "spr": 36.4
+   "spr": 36.4,
+   "mtv": 115.6,
+   "atv": 89.2
   },
   {
    "id": 3721,
@@ -2729,7 +3147,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 126.3,
+   "atv": 108.3
   },
   {
    "id": 147,
@@ -2742,7 +3162,9 @@
    "hh": 44.5,
    "bar": 8.9,
    "sws": 108.6,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 129.1,
+   "atv": 123.3
   },
   {
    "id": 95,
@@ -2755,7 +3177,9 @@
    "hh": 5.4,
    "bar": 0,
    "sws": 94.5,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 132.8,
+   "atv": 125.2
   },
   {
    "id": 1859,
@@ -2768,7 +3192,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 105.1,
+   "atv": 88.0
   },
   {
    "id": 565,
@@ -2781,7 +3207,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 103,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 163.2,
+   "atv": 134.2
   },
   {
    "id": 4459,
@@ -2794,7 +3222,9 @@
    "hh": null,
    "bar": null,
    "sws": 8.4,
-   "spr": null
+   "spr": null,
+   "mtv": 53.9,
+   "atv": null
   },
   {
    "id": 3054,
@@ -2807,7 +3237,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2028,
@@ -2820,7 +3252,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 161,
@@ -2833,7 +3267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2046,
@@ -2846,7 +3282,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 23.8
+   "spr": 23.8,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2156,
@@ -2859,7 +3297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 100,
@@ -2872,7 +3312,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 59.7,
+   "atv": null
   },
   {
    "id": 2102,
@@ -2885,7 +3327,9 @@
    "hh": null,
    "bar": null,
    "sws": 109.8,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 142,
@@ -2898,7 +3342,9 @@
    "hh": null,
    "bar": null,
    "sws": 112,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3723,
@@ -2911,7 +3357,9 @@
    "hh": 44.4,
    "bar": 11.1,
    "sws": 112.2,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 143.7,
+   "atv": 140.0
   },
   {
    "id": 292,
@@ -2924,7 +3372,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 122,
@@ -2937,7 +3387,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.8,
+   "atv": 116.0
   },
   {
    "id": 2830,
@@ -2950,7 +3402,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 76.3,
-   "spr": 28.4
+   "spr": 28.4,
+   "mtv": 101.2,
+   "atv": 89.2
   },
   {
    "id": 149,
@@ -2963,7 +3417,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2176,
@@ -2976,7 +3432,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 148,
@@ -2989,7 +3447,9 @@
    "hh": 11.1,
    "bar": 0,
    "sws": 93.5,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 160.1,
+   "atv": 145.3
   },
   {
    "id": 143,
@@ -3002,7 +3462,9 @@
    "hh": 26.9,
    "bar": 0,
    "sws": 107.7,
-   "spr": 33.3
+   "spr": 33.3,
+   "mtv": 149.8,
+   "atv": 130.0
   },
   {
    "id": 2905,
@@ -3015,7 +3477,9 @@
    "hh": 44.2,
    "bar": 9.6,
    "sws": 113,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 140.8,
+   "atv": 133.1
   },
   {
    "id": 97,
@@ -3028,7 +3492,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94,
-   "spr": 27.5
+   "spr": 27.5,
+   "mtv": 119.4,
+   "atv": 116.5
   },
   {
    "id": 101,
@@ -3041,7 +3507,9 @@
    "hh": 28.6,
    "bar": 0,
    "sws": 117.2,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 124.1,
+   "atv": null
   },
   {
    "id": 99,
@@ -3054,7 +3522,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2217,
@@ -3067,7 +3537,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2036,
@@ -3080,7 +3552,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.6,
+   "atv": 90.0
   },
   {
    "id": 111,
@@ -3093,7 +3567,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 106.5,
+   "atv": null
   },
   {
    "id": 2253,
@@ -3106,7 +3582,9 @@
    "hh": null,
    "bar": null,
    "sws": 111.2,
-   "spr": 9.6
+   "spr": 9.6,
+   "mtv": 95.4,
+   "atv": null
   },
   {
    "id": 112,
@@ -3119,7 +3597,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2262,
@@ -3132,7 +3612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 121,
@@ -3145,7 +3627,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 160,
@@ -3158,7 +3642,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 106.7,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 148.2,
+   "atv": 141.5
   },
   {
    "id": 131,
@@ -3171,7 +3657,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2243,
@@ -3184,7 +3672,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 134,
@@ -3197,7 +3687,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.3,
+   "atv": null
   },
   {
    "id": 2117,
@@ -3210,7 +3702,9 @@
    "hh": 8.3,
    "bar": 0,
    "sws": 105.9,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 124.6,
+   "atv": 93.0
   },
   {
    "id": 129,
@@ -3223,7 +3717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.1,
+   "atv": 105.9
   },
   {
    "id": 144,
@@ -3236,7 +3732,9 @@
    "hh": 20.2,
    "bar": 1.1,
    "sws": 102.5,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 136.8,
+   "atv": 124.6
   },
   {
    "id": 119,
@@ -3249,7 +3747,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 105.7,
-   "spr": 24.7
+   "spr": 24.7,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 115,
@@ -3262,7 +3762,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 115.9,
+   "atv": null
   },
   {
    "id": 2013,
@@ -3275,7 +3777,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 103,
-   "spr": 29
+   "spr": 29,
+   "mtv": 133.9,
+   "atv": 104.0
   },
   {
    "id": 123,
@@ -3288,7 +3792,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.5,
+   "atv": null
   },
   {
    "id": 118,
@@ -3301,7 +3807,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2040,
@@ -3314,7 +3822,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2130,
@@ -3327,7 +3837,9 @@
    "hh": 11.1,
    "bar": 0,
    "sws": 83.8,
-   "spr": 29.8
+   "spr": 29.8,
+   "mtv": 86.3,
+   "atv": null
   },
   {
    "id": 109,
@@ -3340,7 +3852,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2763,
@@ -3353,7 +3867,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 116.8,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 53.9,
+   "atv": null
   },
   {
    "id": 133,
@@ -3366,7 +3882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2896,
@@ -3379,7 +3897,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 102.8,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 130.5,
+   "atv": 126.7
   },
   {
    "id": 117,
@@ -3392,7 +3912,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2274,
@@ -3405,7 +3927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 153,
@@ -3418,7 +3942,9 @@
    "hh": 31.9,
    "bar": 6.4,
    "sws": 109.1,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 162.5,
+   "atv": 147.9
   },
   {
    "id": 2131,
@@ -3431,7 +3957,9 @@
    "hh": 40,
    "bar": 0,
    "sws": 116.8,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 103.2,
+   "atv": null
   },
   {
    "id": 245,
@@ -3444,7 +3972,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 249,
@@ -3457,7 +3987,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.3,
+   "atv": 98.3
   },
   {
    "id": 277,
@@ -3470,7 +4002,9 @@
    "hh": 50.5,
    "bar": 8,
    "sws": 115.4,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 135.7,
+   "atv": 131.8
   },
   {
    "id": 283,
@@ -3483,7 +4017,9 @@
    "hh": 5.8,
    "bar": 0,
    "sws": 100.6,
-   "spr": 33.5
+   "spr": 33.5,
+   "mtv": 137.6,
+   "atv": 116.8
   },
   {
    "id": 256,
@@ -3496,7 +4032,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.3,
+   "atv": 115.4
   },
   {
    "id": 270,
@@ -3509,7 +4047,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 96.6,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1918,
@@ -3522,7 +4062,9 @@
    "hh": 21.2,
    "bar": 0,
    "sws": 106.1,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 133.9,
+   "atv": 123.3
   },
   {
    "id": 2173,
@@ -3535,7 +4077,9 @@
    "hh": 40,
    "bar": 0,
    "sws": 107.8,
-   "spr": 28.7
+   "spr": 28.7,
+   "mtv": 135.3,
+   "atv": 127.5
   },
   {
    "id": 265,
@@ -3548,7 +4092,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 91.9,
-   "spr": 28.9
+   "spr": 28.9,
+   "mtv": 112.8,
+   "atv": 111.5
   },
   {
    "id": 293,
@@ -3561,7 +4107,9 @@
    "hh": 45.7,
    "bar": 12.9,
    "sws": 116.8,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 159.6,
+   "atv": 142.3
   },
   {
    "id": 274,
@@ -3574,7 +4122,9 @@
    "hh": 40.6,
    "bar": 5.5,
    "sws": 109,
-   "spr": 33
+   "spr": 33,
+   "mtv": 142.1,
+   "atv": 130.8
   },
   {
    "id": 300,
@@ -3587,7 +4137,9 @@
    "hh": 25.4,
    "bar": 0,
    "sws": 105.1,
-   "spr": 32.6
+   "spr": 32.6,
+   "mtv": 159.6,
+   "atv": 147.6
   },
   {
    "id": 2994,
@@ -3600,7 +4152,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94.6,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 110.6,
+   "atv": 109.0
   },
   {
    "id": 251,
@@ -3613,7 +4167,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 255,
@@ -3626,7 +4182,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 91.9,
-   "spr": 28.9
+   "spr": 28.9,
+   "mtv": 104.3,
+   "atv": 101.5
   },
   {
    "id": 261,
@@ -3639,7 +4197,9 @@
    "hh": 10.7,
    "bar": 0,
    "sws": 89.5,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 126.2,
+   "atv": 116.5
   },
   {
    "id": 268,
@@ -3652,7 +4212,9 @@
    "hh": 26.1,
    "bar": 0,
    "sws": 108.8,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 142.7,
+   "atv": 133.3
   },
   {
    "id": 2866,
@@ -3665,7 +4227,9 @@
    "hh": 38.7,
    "bar": 6.6,
    "sws": 111.8,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 148.7,
+   "atv": 131.8
   },
   {
    "id": 240,
@@ -3678,7 +4242,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 100.6,
+   "atv": 95.6
   },
   {
    "id": 294,
@@ -3691,7 +4257,9 @@
    "hh": 43,
    "bar": 6.7,
    "sws": 112,
-   "spr": 32
+   "spr": 32,
+   "mtv": 152.1,
+   "atv": 142.7
   },
   {
    "id": 3718,
@@ -3704,7 +4272,9 @@
    "hh": 49.6,
    "bar": 16.8,
    "sws": 117.6,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 137.3,
+   "atv": 126.3
   },
   {
    "id": 296,
@@ -3717,7 +4287,9 @@
    "hh": 40,
    "bar": 20,
    "sws": 119.3,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 771,
@@ -3730,7 +4302,9 @@
    "hh": 46.3,
    "bar": 9.8,
    "sws": 110.2,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 127.5,
+   "atv": 124.4
   },
   {
    "id": 275,
@@ -3743,7 +4317,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 100.9,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 115.2,
+   "atv": 111.8
   },
   {
    "id": 890,
@@ -3756,7 +4332,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 128.1,
+   "atv": null
   },
   {
    "id": 1912,
@@ -3769,7 +4347,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 60.0,
+   "atv": null
   },
   {
    "id": 1957,
@@ -3782,7 +4362,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 74.4,
-   "spr": 31
+   "spr": 31,
+   "mtv": 118.1,
+   "atv": 112.8
   },
   {
    "id": 2042,
@@ -3795,7 +4377,9 @@
    "hh": 29,
    "bar": 4.3,
    "sws": 108.6,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 179.8,
+   "atv": 134.1
   },
   {
    "id": 871,
@@ -3808,7 +4392,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2043,
@@ -3821,7 +4407,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.3,
+   "atv": 111.2
   },
   {
    "id": 278,
@@ -3834,7 +4422,9 @@
    "hh": 24.1,
    "bar": 3.2,
    "sws": 101.7,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 144.5,
+   "atv": 127.5
   },
   {
    "id": 235,
@@ -3847,7 +4437,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 285,
@@ -3860,7 +4452,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 271,
@@ -3873,7 +4467,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 598,
@@ -3886,7 +4482,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 54.1,
+   "atv": null
   },
   {
    "id": 2085,
@@ -3899,7 +4497,9 @@
    "hh": 29.5,
    "bar": 5.1,
    "sws": 110.6,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 139.0,
+   "atv": 115.7
   },
   {
    "id": 2071,
@@ -3912,7 +4512,9 @@
    "hh": 53.8,
    "bar": 15.4,
    "sws": 117.8,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 122.3,
+   "atv": 113.6
   },
   {
    "id": 257,
@@ -3925,7 +4527,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 51.5,
+   "atv": null
   },
   {
    "id": 2898,
@@ -3938,7 +4542,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 289,
@@ -3951,7 +4557,9 @@
    "hh": 71.4,
    "bar": 0,
    "sws": 113.6,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 139.9,
+   "atv": 122.6
   },
   {
    "id": 302,
@@ -3964,7 +4572,9 @@
    "hh": 31.6,
    "bar": 4.3,
    "sws": 114.3,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 143.4,
+   "atv": 134.9
   },
   {
    "id": 1763,
@@ -3977,7 +4587,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 85.0,
+   "atv": null
   },
   {
    "id": 3040,
@@ -3990,7 +4602,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 299,
@@ -4003,7 +4617,9 @@
    "hh": 10.2,
    "bar": 0,
    "sws": 101.5,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 143.6,
+   "atv": 131.6
   },
   {
    "id": 1911,
@@ -4016,7 +4632,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2158,
@@ -4029,7 +4647,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 139,
@@ -4042,7 +4662,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 113.5,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 263,
@@ -4055,7 +4677,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 288,
@@ -4068,7 +4692,9 @@
    "hh": 12.7,
    "bar": 1.8,
    "sws": 102.7,
-   "spr": 32
+   "spr": 32,
+   "mtv": 136.3,
+   "atv": 122.0
   },
   {
    "id": 298,
@@ -4081,7 +4707,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 99,
-   "spr": 33
+   "spr": 33,
+   "mtv": 146.8,
+   "atv": 136.0
   },
   {
    "id": 800,
@@ -4094,7 +4722,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.8,
+   "atv": 103.6
   },
   {
    "id": 266,
@@ -4107,7 +4737,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 100.1,
-   "spr": 28.1
+   "spr": 28.1,
+   "mtv": 106.4,
+   "atv": 95.6
   },
   {
    "id": 269,
@@ -4120,7 +4752,9 @@
    "hh": 17,
    "bar": 0,
    "sws": 102.7,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 138.6,
+   "atv": 130.7
   },
   {
    "id": 244,
@@ -4133,7 +4767,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 102.8,
+   "atv": null
   },
   {
    "id": 2806,
@@ -4146,7 +4782,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 284,
@@ -4159,7 +4797,9 @@
    "hh": 18.8,
    "bar": 4.2,
    "sws": 105.9,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 143.1,
+   "atv": 123.8
   },
   {
    "id": 2142,
@@ -4172,7 +4812,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 247,
@@ -4185,7 +4827,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 98,
-   "spr": 22.5
+   "spr": 22.5,
+   "mtv": 113.3,
+   "atv": null
   },
   {
    "id": 234,
@@ -4198,7 +4842,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.4,
+   "atv": 84.2
   },
   {
    "id": 267,
@@ -4211,7 +4857,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 88.4,
-   "spr": 28.2
+   "spr": 28.2,
+   "mtv": 98.0,
+   "atv": null
   },
   {
    "id": 236,
@@ -4224,7 +4872,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 264,
@@ -4237,7 +4887,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 252,
@@ -4250,7 +4902,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 52.6,
-   "spr": 26.5
+   "spr": 26.5,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2170,
@@ -4263,7 +4917,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 282,
@@ -4276,7 +4932,9 @@
    "hh": 18.1,
    "bar": 1.4,
    "sws": 107.8,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 130.8,
+   "atv": 127.6
   },
   {
    "id": 281,
@@ -4289,7 +4947,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 111.7,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 141.3,
+   "atv": 124.2
   },
   {
    "id": 253,
@@ -4302,7 +4962,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 52.5,
+   "atv": null
   },
   {
    "id": 3719,
@@ -4315,7 +4977,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 108.0,
+   "atv": 104.4
   },
   {
    "id": 248,
@@ -4328,7 +4992,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2202,
@@ -4341,7 +5007,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 286,
@@ -4354,7 +5022,9 @@
    "hh": 26.7,
    "bar": 0,
    "sws": 107.5,
-   "spr": 31
+   "spr": 31,
+   "mtv": 136.0,
+   "atv": 116.8
   },
   {
    "id": 2186,
@@ -4367,7 +5037,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 250,
@@ -4380,7 +5052,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 117.6,
+   "atv": 72.7
   },
   {
    "id": 272,
@@ -4393,7 +5067,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2771,
@@ -4406,7 +5082,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 273,
@@ -4419,7 +5097,9 @@
    "hh": 58.5,
    "bar": 7.3,
    "sws": 109.6,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 131.2,
+   "atv": 120.9
   },
   {
    "id": 2955,
@@ -4432,7 +5112,9 @@
    "hh": 14.3,
    "bar": 0,
    "sws": 96.1,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 93.5,
+   "atv": null
   },
   {
    "id": 1909,
@@ -4445,7 +5127,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3055,
@@ -4458,7 +5142,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 239,
@@ -4471,7 +5157,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 301,
@@ -4484,7 +5172,9 @@
    "hh": 34.1,
    "bar": 2.4,
    "sws": 110.4,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 142.9,
+   "atv": 140.5
   },
   {
    "id": 1022,
@@ -4497,7 +5187,9 @@
    "hh": 23.2,
    "bar": 1.8,
    "sws": 106.9,
-   "spr": 30
+   "spr": 30,
+   "mtv": 137.4,
+   "atv": 126.5
   },
   {
    "id": 4463,
@@ -4510,7 +5202,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 96.2,
+   "atv": null
   },
   {
    "id": 1013,
@@ -4523,7 +5217,9 @@
    "hh": 16.9,
    "bar": 0,
    "sws": 100.6,
-   "spr": 32.9
+   "spr": 32.9,
+   "mtv": 129.4,
+   "atv": 109.6
   },
   {
    "id": 1849,
@@ -4536,7 +5232,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 102.7,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 127.9,
+   "atv": 122.8
   },
   {
    "id": 1030,
@@ -4549,7 +5247,9 @@
    "hh": 22.2,
    "bar": 3.7,
    "sws": 101.2,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 129.1,
+   "atv": 123.4
   },
   {
    "id": 1004,
@@ -4562,7 +5262,9 @@
    "hh": 18.4,
    "bar": 1.6,
    "sws": 101.2,
-   "spr": 34.2
+   "spr": 34.2,
+   "mtv": 149.7,
+   "atv": 127.1
   },
   {
    "id": 1029,
@@ -4575,7 +5277,9 @@
    "hh": 28.5,
    "bar": 6.7,
    "sws": 106.5,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 165.8,
+   "atv": 120.9
   },
   {
    "id": 1010,
@@ -4588,7 +5292,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 111.2,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 94.5,
+   "atv": null
   },
   {
    "id": 3716,
@@ -4601,7 +5307,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 107.3,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 127.9,
+   "atv": 124.1
   },
   {
    "id": 2238,
@@ -4614,7 +5322,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.1,
-   "spr": 23.3
+   "spr": 23.3,
+   "mtv": 131.6,
+   "atv": 126.5
   },
   {
    "id": 1860,
@@ -4627,7 +5337,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 129.9,
+   "atv": 118.3
   },
   {
    "id": 1850,
@@ -4640,7 +5352,9 @@
    "hh": 10.5,
    "bar": 0,
    "sws": 99,
-   "spr": 29.1
+   "spr": 29.1,
+   "mtv": 115.6,
+   "atv": 93.8
   },
   {
    "id": 1016,
@@ -4653,7 +5367,9 @@
    "hh": 20.6,
    "bar": 1.5,
    "sws": 106.1,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 147.9,
+   "atv": 133.3
   },
   {
    "id": 1019,
@@ -4666,7 +5382,9 @@
    "hh": 55.3,
    "bar": 18.4,
    "sws": 120.1,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 156.9,
+   "atv": 129.9
   },
   {
    "id": 1844,
@@ -4679,7 +5397,9 @@
    "hh": 27,
    "bar": 0.9,
    "sws": 100.1,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 148.2,
+   "atv": 146.3
   },
   {
    "id": 3014,
@@ -4692,7 +5412,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 105.1,
-   "spr": 22.9
+   "spr": 22.9,
+   "mtv": 91.1,
+   "atv": 90.0
   },
   {
    "id": 859,
@@ -4705,7 +5427,9 @@
    "hh": 19.4,
    "bar": 0,
    "sws": 101.7,
-   "spr": 29.1
+   "spr": 29.1,
+   "mtv": 132.3,
+   "atv": 112.7
   },
   {
    "id": 1020,
@@ -4718,7 +5442,9 @@
    "hh": 39.6,
    "bar": 5.5,
    "sws": 112.3,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 125.2,
+   "atv": 117.3
   },
   {
    "id": 1007,
@@ -4731,7 +5457,9 @@
    "hh": 53.5,
    "bar": 16,
    "sws": 118.8,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 156.9,
+   "atv": 150.0
   },
   {
    "id": 1840,
@@ -4744,7 +5472,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.2,
+   "atv": 97.7
   },
   {
    "id": 2245,
@@ -4757,7 +5487,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 135.8,
+   "atv": 116.8
   },
   {
    "id": 1008,
@@ -4770,7 +5502,9 @@
    "hh": 31.8,
    "bar": 1.1,
    "sws": 107.2,
-   "spr": 33
+   "spr": 33,
+   "mtv": 149.5,
+   "atv": 139.9
   },
   {
    "id": 942,
@@ -4783,7 +5517,9 @@
    "hh": 14.1,
    "bar": 0,
    "sws": 100.1,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 135.2,
+   "atv": 128.1
   },
   {
    "id": 1037,
@@ -4796,7 +5532,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.3,
+   "atv": null
   },
   {
    "id": 1854,
@@ -4809,7 +5547,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.8,
+   "atv": 117.5
   },
   {
    "id": 1719,
@@ -4822,7 +5562,9 @@
    "hh": 8.7,
    "bar": 0,
    "sws": 102,
-   "spr": 30
+   "spr": 30,
+   "mtv": 125.2,
+   "atv": 115.9
   },
   {
    "id": 1018,
@@ -4835,7 +5577,9 @@
    "hh": 21.4,
    "bar": 0,
    "sws": 98.2,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 103.5,
+   "atv": 93.8
   },
   {
    "id": 1021,
@@ -4848,7 +5592,9 @@
    "hh": 18.1,
    "bar": 0,
    "sws": 105.1,
-   "spr": 33
+   "spr": 33,
+   "mtv": 144.5,
+   "atv": 130.4
   },
   {
    "id": 1032,
@@ -4861,7 +5607,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 4465,
@@ -4874,7 +5622,9 @@
    "hh": 40,
    "bar": 13.3,
    "sws": 117.3,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 145.3,
+   "atv": 141.6
   },
   {
    "id": 1000,
@@ -4887,7 +5637,9 @@
    "hh": 32.4,
    "bar": 4.8,
    "sws": 112.5,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 140.3,
+   "atv": 132.0
   },
   {
    "id": 1026,
@@ -4900,7 +5652,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1857,
@@ -4913,7 +5667,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 98.7,
-   "spr": 29.8
+   "spr": 29.8,
+   "mtv": 117.2,
+   "atv": 114.1
   },
   {
    "id": 1841,
@@ -4926,7 +5682,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2147,
@@ -4939,7 +5697,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1036,
@@ -4952,7 +5712,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.9,
+   "atv": null
   },
   {
    "id": 1024,
@@ -4965,7 +5727,9 @@
    "hh": 29.4,
    "bar": 0,
    "sws": 108.1,
-   "spr": 31
+   "spr": 31,
+   "mtv": 117.3,
+   "atv": 87.4
   },
   {
    "id": 1734,
@@ -4978,7 +5742,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 95.3,
-   "spr": 24.4
+   "spr": 24.4,
+   "mtv": 104.3,
+   "atv": null
   },
   {
    "id": 1014,
@@ -4991,7 +5757,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1867,
@@ -5004,7 +5772,9 @@
    "hh": 11.1,
    "bar": 0,
    "sws": 101.7,
-   "spr": 26.4
+   "spr": 26.4,
+   "mtv": 123.9,
+   "atv": 118.3
   },
   {
    "id": 1003,
@@ -5017,7 +5787,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 113.3,
-   "spr": 27.5
+   "spr": 27.5,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1983,
@@ -5030,7 +5802,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 81.0,
+   "atv": null
   },
   {
    "id": 1768,
@@ -5043,7 +5817,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 996,
@@ -5056,7 +5832,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2062,
@@ -5069,7 +5847,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2269,
@@ -5082,7 +5862,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2227,
@@ -5095,7 +5877,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1011,
@@ -5108,7 +5892,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1866,
@@ -5121,7 +5907,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 103.6,
-   "spr": 31
+   "spr": 31,
+   "mtv": 119.1,
+   "atv": null
   },
   {
    "id": 2867,
@@ -5134,7 +5922,9 @@
    "hh": 40.9,
    "bar": 0,
    "sws": 107.7,
-   "spr": 33
+   "spr": 33,
+   "mtv": 129.4,
+   "atv": 115.2
   },
   {
    "id": 19,
@@ -5147,7 +5937,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 99.6,
+   "atv": 99.5
   },
   {
    "id": 3714,
@@ -5160,7 +5952,9 @@
    "hh": 30,
    "bar": 0,
    "sws": 116.7,
-   "spr": 28.8
+   "spr": 28.8,
+   "mtv": 133.4,
+   "atv": null
   },
   {
    "id": 224,
@@ -5173,7 +5967,9 @@
    "hh": 30.8,
    "bar": 0,
    "sws": 107,
-   "spr": 29.6
+   "spr": 29.6,
+   "mtv": 120.4,
+   "atv": 114.3
   },
   {
    "id": 1039,
@@ -5186,7 +5982,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 106.2,
-   "spr": 26.7
+   "spr": 26.7,
+   "mtv": 116.8,
+   "atv": 90.3
   },
   {
    "id": 1853,
@@ -5199,7 +5997,9 @@
    "hh": 100,
    "bar": 0,
    "sws": 94.6,
-   "spr": 25.3
+   "spr": 25.3,
+   "mtv": 114.4,
+   "atv": null
   },
   {
    "id": 1035,
@@ -5212,7 +6012,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.8,
+   "atv": null
   },
   {
    "id": 2115,
@@ -5225,7 +6027,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 104.4,
-   "spr": 28.2
+   "spr": 28.2,
+   "mtv": 113.5,
+   "atv": 87.1
   },
   {
    "id": 2765,
@@ -5238,7 +6042,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.1,
+   "atv": 103.8
   },
   {
    "id": 2284,
@@ -5251,7 +6057,9 @@
    "hh": 14.8,
    "bar": 3.7,
    "sws": 107.5,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 131.6,
+   "atv": 113.1
   },
   {
    "id": 1845,
@@ -5264,7 +6072,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1846,
@@ -5277,7 +6087,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3715,
@@ -5290,7 +6102,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 60.0,
+   "atv": null
   },
   {
    "id": 1862,
@@ -5303,7 +6117,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 98.3,
-   "spr": 27.8
+   "spr": 27.8,
+   "mtv": 115.1,
+   "atv": 114.7
   },
   {
    "id": 1852,
@@ -5316,7 +6132,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94.6,
-   "spr": 28
+   "spr": 28,
+   "mtv": 118.3,
+   "atv": 116.0
   },
   {
    "id": 1868,
@@ -5329,7 +6147,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1858,
@@ -5342,7 +6162,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 109.4,
-   "spr": 27.1
+   "spr": 27.1,
+   "mtv": 92.7,
+   "atv": null
   },
   {
    "id": 2886,
@@ -5355,7 +6177,9 @@
    "hh": 36.9,
    "bar": 4.8,
    "sws": 115.4,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 158.0,
+   "atv": 137.8
   },
   {
    "id": 1025,
@@ -5368,7 +6192,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1012,
@@ -5381,7 +6207,9 @@
    "hh": null,
    "bar": null,
    "sws": 115.4,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1863,
@@ -5394,7 +6222,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 24.6
+   "spr": 24.6,
+   "mtv": 134.5,
+   "atv": null
   },
   {
    "id": 3090,
@@ -5407,7 +6237,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2887,
@@ -5420,7 +6252,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 108.6,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 117.8,
+   "atv": null
   },
   {
    "id": 2777,
@@ -5433,7 +6267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1847,
@@ -5446,7 +6282,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3713,
@@ -5459,7 +6297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1028,
@@ -5472,7 +6312,9 @@
    "hh": null,
    "bar": null,
    "sws": 107.7,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2193,
@@ -5485,7 +6327,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2199,
@@ -5498,7 +6342,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 995,
@@ -5511,7 +6357,9 @@
    "hh": null,
    "bar": null,
    "sws": 107.3,
-   "spr": 28.9
+   "spr": 28.9,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1002,
@@ -5524,7 +6372,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 64.2,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 127.6,
+   "atv": 123.0
   },
   {
    "id": 3706,
@@ -5537,7 +6387,9 @@
    "hh": 28.6,
    "bar": 0,
    "sws": 114.1,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 93.0,
+   "atv": 76.6
   },
   {
    "id": 758,
@@ -5550,7 +6402,9 @@
    "hh": 13.3,
    "bar": 0,
    "sws": 101.4,
-   "spr": 34.3
+   "spr": 34.3,
+   "mtv": 151.4,
+   "atv": 111.2
   },
   {
    "id": 1622,
@@ -5563,7 +6417,9 @@
    "hh": 6.2,
    "bar": 0,
    "sws": 100.4,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 113.0,
+   "atv": 101.5
   },
   {
    "id": 1572,
@@ -5576,7 +6432,9 @@
    "hh": 15.4,
    "bar": 0,
    "sws": 115.6,
-   "spr": 29
+   "spr": 29,
+   "mtv": 129.4,
+   "atv": 125.9
   },
   {
    "id": 1579,
@@ -5589,7 +6447,9 @@
    "hh": 18,
    "bar": 1,
    "sws": 103.6,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 147.7,
+   "atv": 112.8
   },
   {
    "id": 1624,
@@ -5602,7 +6462,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 100.4,
-   "spr": 25.2
+   "spr": 25.2,
+   "mtv": 94.0,
+   "atv": null
   },
   {
    "id": 1571,
@@ -5615,7 +6477,9 @@
    "hh": 19.6,
    "bar": 4.7,
    "sws": 110.1,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 136.5,
+   "atv": 121.0
   },
   {
    "id": 2116,
@@ -5628,7 +6492,9 @@
    "hh": 21.7,
    "bar": 0.4,
    "sws": 106.4,
-   "spr": 33.8
+   "spr": 33.8,
+   "mtv": 156.1,
+   "atv": 148.2
   },
   {
    "id": 2078,
@@ -5641,7 +6507,9 @@
    "hh": 27.4,
    "bar": 1.8,
    "sws": 105.4,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 154.7,
+   "atv": 128.1
   },
   {
    "id": 2878,
@@ -5654,7 +6522,9 @@
    "hh": 6.4,
    "bar": 0,
    "sws": 95.1,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 135.2,
+   "atv": 124.6
   },
   {
    "id": 2183,
@@ -5667,7 +6537,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 109.4,
+   "atv": null
   },
   {
    "id": 1617,
@@ -5680,7 +6552,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 125.4,
+   "atv": 120.7
   },
   {
    "id": 1584,
@@ -5693,7 +6567,9 @@
    "hh": 28.2,
    "bar": 3.9,
    "sws": 106.1,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 133.7,
+   "atv": 126.2
   },
   {
    "id": 1566,
@@ -5706,7 +6582,9 @@
    "hh": 31.6,
    "bar": 5.3,
    "sws": 106.1,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 144.5,
+   "atv": 143.1
   },
   {
    "id": 1597,
@@ -5719,7 +6597,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 96.6,
-   "spr": 30
+   "spr": 30,
+   "mtv": 120.5,
+   "atv": 89.2
   },
   {
    "id": 1596,
@@ -5732,7 +6612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 106.2,
+   "atv": 83.5
   },
   {
    "id": 2093,
@@ -5745,7 +6627,9 @@
    "hh": 37.2,
    "bar": 7.8,
    "sws": 120.4,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 131.0,
+   "atv": 124.7
   },
   {
    "id": 2197,
@@ -5758,7 +6642,9 @@
    "hh": 35.2,
    "bar": 6.4,
    "sws": 119.7,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 152.9,
+   "atv": 147.3
   },
   {
    "id": 1586,
@@ -5771,7 +6657,9 @@
    "hh": 30.2,
    "bar": 4.5,
    "sws": 109,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 132.3,
+   "atv": 128.9
   },
   {
    "id": 1568,
@@ -5784,7 +6672,9 @@
    "hh": 21.8,
    "bar": 0,
    "sws": 101.2,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 148.2,
+   "atv": 137.0
   },
   {
    "id": 1558,
@@ -5797,7 +6687,9 @@
    "hh": 24.7,
    "bar": 2.5,
    "sws": 114.1,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 152.6,
+   "atv": 147.9
   },
   {
    "id": 1562,
@@ -5810,7 +6702,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 106.7,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 118.6,
+   "atv": 92.2
   },
   {
    "id": 1609,
@@ -5823,7 +6717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 105.9,
+   "atv": 99.1
   },
   {
    "id": 1563,
@@ -5836,7 +6732,9 @@
    "hh": 31.4,
    "bar": 5.7,
    "sws": 116,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 145.5,
+   "atv": 133.6
   },
   {
    "id": 1589,
@@ -5849,7 +6747,9 @@
    "hh": 37.7,
    "bar": 4.6,
    "sws": 110.9,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 137.1,
+   "atv": 124.7
   },
   {
    "id": 876,
@@ -5862,7 +6762,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 83.2,
-   "spr": 27.9
+   "spr": 27.9,
+   "mtv": 124.4,
+   "atv": 115.6
   },
   {
    "id": 1610,
@@ -5875,7 +6777,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1573,
@@ -5888,7 +6792,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1602,
@@ -5901,7 +6807,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1577,
@@ -5914,7 +6822,9 @@
    "hh": 33.2,
    "bar": 2.2,
    "sws": 108,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 150.8,
+   "atv": 125.7
   },
   {
    "id": 1616,
@@ -5927,7 +6837,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 109.4,
+   "atv": null
   },
   {
    "id": 2278,
@@ -5940,7 +6852,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 110.4,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2280,
@@ -5953,7 +6867,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1585,
@@ -5966,7 +6882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1614,
@@ -5979,7 +6897,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 105.9,
-   "spr": 29
+   "spr": 29,
+   "mtv": 120.7,
+   "atv": 116.4
   },
   {
    "id": 1618,
@@ -5992,7 +6912,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2258,
@@ -6005,7 +6927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1612,
@@ -6018,7 +6942,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1615,
@@ -6031,7 +6957,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 50.1,
+   "atv": null
   },
   {
    "id": 2213,
@@ -6044,7 +6972,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 93.3,
-   "spr": 28.3
+   "spr": 28.3,
+   "mtv": 111.8,
+   "atv": 86.1
   },
   {
    "id": 1608,
@@ -6057,7 +6987,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1574,
@@ -6070,7 +7002,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2909,
@@ -6083,7 +7017,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2868,
@@ -6096,7 +7032,9 @@
    "hh": 32.8,
    "bar": 4.5,
    "sws": 112.5,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 156.8,
+   "atv": 146.3
   },
   {
    "id": 1599,
@@ -6109,7 +7047,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94.6,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 99.6,
+   "atv": null
   },
   {
    "id": 4419,
@@ -6122,7 +7062,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1611,
@@ -6135,7 +7077,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1560,
@@ -6148,7 +7092,9 @@
    "hh": 27.9,
    "bar": 4.2,
    "sws": 109.3,
-   "spr": 34.6
+   "spr": 34.6,
+   "mtv": 153.9,
+   "atv": 146.6
   },
   {
    "id": 1591,
@@ -6161,7 +7107,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2782,
@@ -6174,7 +7122,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1625,
@@ -6187,7 +7137,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 89.5,
+   "atv": null
   },
   {
    "id": 2225,
@@ -6200,7 +7152,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1555,
@@ -6213,7 +7167,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1587,
@@ -6226,7 +7182,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.3,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 113.8,
+   "atv": 112.3
   },
   {
    "id": 2029,
@@ -6239,7 +7197,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 105.3,
+   "atv": 90.9
   },
   {
    "id": 2100,
@@ -6252,7 +7212,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 104.6,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 58.9,
+   "atv": null
   },
   {
    "id": 3063,
@@ -6265,7 +7227,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.1,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 74.8,
+   "atv": null
   },
   {
    "id": 1601,
@@ -6278,7 +7242,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1600,
@@ -6291,7 +7257,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 70.8,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 94.6,
+   "atv": null
   },
   {
    "id": 1567,
@@ -6304,7 +7272,9 @@
    "hh": 36.4,
    "bar": 1.2,
    "sws": 104.4,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 145.3,
+   "atv": 133.4
   },
   {
    "id": 1594,
@@ -6317,7 +7287,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 133.9,
+   "atv": 133.3
   },
   {
    "id": 1559,
@@ -6330,7 +7302,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 111.2,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 149.3,
+   "atv": null
   },
   {
    "id": 2035,
@@ -6343,7 +7317,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2233,
@@ -6356,7 +7332,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2940,
@@ -6369,7 +7347,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1621,
@@ -6382,7 +7362,9 @@
    "hh": 7.7,
    "bar": 0,
    "sws": 99.8,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 125.9,
+   "atv": 120.4
   },
   {
    "id": 2216,
@@ -6395,7 +7377,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1581,
@@ -6408,7 +7392,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2932,
@@ -6421,7 +7407,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.8,
+   "atv": 100.9
   },
   {
    "id": 1613,
@@ -6434,7 +7422,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.7,
+   "atv": 105.1
   },
   {
    "id": 2972,
@@ -6447,7 +7437,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 111.8,
+   "atv": null
   },
   {
    "id": 1593,
@@ -6460,7 +7452,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2101,
@@ -6473,7 +7467,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 1575,
@@ -6486,7 +7482,9 @@
    "hh": 11.8,
    "bar": 2.9,
    "sws": 100.4,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 150.3,
+   "atv": 124.9
   },
   {
    "id": 1619,
@@ -6499,7 +7497,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 95.6,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 124.9,
+   "atv": 113.0
   },
   {
    "id": 1604,
@@ -6512,7 +7512,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.8,
+   "atv": null
   },
   {
    "id": 2048,
@@ -6525,7 +7527,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3003,
@@ -6538,7 +7542,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": 25.6
+   "spr": 25.6,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 841,
@@ -6551,7 +7557,9 @@
    "hh": 36.5,
    "bar": 4.8,
    "sws": 110.6,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 143.6,
+   "atv": 141.9
   },
   {
    "id": 2962,
@@ -6564,7 +7572,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 76.1,
+   "atv": null
   },
   {
    "id": 2032,
@@ -6577,7 +7587,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 82.2,
+   "atv": null
   },
   {
    "id": 2210,
@@ -6590,7 +7602,9 @@
    "hh": 30.2,
    "bar": 0,
    "sws": 108.5,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 140.3,
+   "atv": 127.9
   },
   {
    "id": 885,
@@ -6603,7 +7617,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 120.7,
+   "atv": 95.8
   },
   {
    "id": 857,
@@ -6616,7 +7632,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.3,
+   "atv": 100.3
   },
   {
    "id": 2182,
@@ -6629,7 +7647,9 @@
    "hh": 36,
    "bar": 8,
    "sws": 117.5,
-   "spr": 30
+   "spr": 30,
+   "mtv": 94.6,
+   "atv": 94.6
   },
   {
    "id": 228,
@@ -6642,7 +7662,9 @@
    "hh": 43.9,
    "bar": 2.4,
    "sws": 108,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 138.4,
+   "atv": 124.9
   },
   {
    "id": 853,
@@ -6655,7 +7677,9 @@
    "hh": 37.2,
    "bar": 4.8,
    "sws": 110.7,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 143.6,
+   "atv": 123.6
   },
   {
    "id": 840,
@@ -6668,7 +7692,9 @@
    "hh": 15.8,
    "bar": 1,
    "sws": 101.2,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 155.1,
+   "atv": 127.9
   },
   {
    "id": 850,
@@ -6681,7 +7707,9 @@
    "hh": 39,
    "bar": 6.4,
    "sws": 114.4,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 146.8,
+   "atv": 126.3
   },
   {
    "id": 827,
@@ -6694,7 +7722,9 @@
    "hh": 46.9,
    "bar": 11.9,
    "sws": 120.1,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 167.7,
+   "atv": 151.9
   },
   {
    "id": 837,
@@ -6707,7 +7737,9 @@
    "hh": 22.4,
    "bar": 2.4,
    "sws": 107.3,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 147.6,
+   "atv": 123.1
   },
   {
    "id": 2893,
@@ -6720,7 +7752,9 @@
    "hh": 37.2,
    "bar": 5.8,
    "sws": 108.1,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 141.1,
+   "atv": 123.9
   },
   {
    "id": 605,
@@ -6733,7 +7767,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.9,
+   "atv": 110.1
   },
   {
    "id": 881,
@@ -6746,7 +7782,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.1,
+   "atv": 104.6
   },
   {
    "id": 852,
@@ -6759,7 +7797,9 @@
    "hh": 32.7,
    "bar": 10.6,
    "sws": 109,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 148.9,
+   "atv": 129.7
   },
   {
    "id": 828,
@@ -6772,7 +7812,9 @@
    "hh": 55.9,
    "bar": 13.9,
    "sws": 115.6,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 120.9,
+   "atv": 119.6
   },
   {
    "id": 897,
@@ -6785,7 +7827,9 @@
    "hh": 37.4,
    "bar": 5.5,
    "sws": 108.8,
-   "spr": 33.8
+   "spr": 33.8,
+   "mtv": 158.0,
+   "atv": 153.5
   },
   {
    "id": 889,
@@ -6798,7 +7842,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 112.3,
+   "atv": null
   },
   {
    "id": 1851,
@@ -6811,7 +7857,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 83.7,
+   "atv": 80.1
   },
   {
    "id": 831,
@@ -6824,7 +7872,9 @@
    "hh": 11.7,
    "bar": 0,
    "sws": 98,
-   "spr": 35.7
+   "spr": 35.7,
+   "mtv": 154.5,
+   "atv": 141.3
   },
   {
    "id": 868,
@@ -6837,7 +7887,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 77.1,
-   "spr": 28.7
+   "spr": 28.7,
+   "mtv": 128.9,
+   "atv": 116.0
   },
   {
    "id": 848,
@@ -6850,7 +7902,9 @@
    "hh": 46.4,
    "bar": 8.5,
    "sws": 112.3,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 143.2,
+   "atv": 102.4
   },
   {
    "id": 855,
@@ -6863,7 +7917,9 @@
    "hh": 24.1,
    "bar": 3.6,
    "sws": 106.5,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 137.3,
+   "atv": 128.4
   },
   {
    "id": 863,
@@ -6876,7 +7932,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 99.9,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 130.4,
+   "atv": 118.6
   },
   {
    "id": 844,
@@ -6889,7 +7947,9 @@
    "hh": 37.4,
    "bar": 5.4,
    "sws": 111.7,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 139.4,
+   "atv": 128.4
   },
   {
    "id": 2351,
@@ -6902,7 +7962,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 879,
@@ -6915,7 +7977,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 568,
@@ -6928,7 +7992,9 @@
    "hh": 41.2,
    "bar": 12.3,
    "sws": 107.8,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 124.9,
+   "atv": 115.1
   },
   {
    "id": 893,
@@ -6941,7 +8007,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 85.9,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 133.7,
+   "atv": 120.1
   },
   {
    "id": 1913,
@@ -6954,7 +8022,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 894,
@@ -6967,7 +8037,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 106.9,
-   "spr": 26.4
+   "spr": 26.4,
+   "mtv": 107.7,
+   "atv": 106.7
   },
   {
    "id": 3057,
@@ -6980,7 +8052,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3746,
@@ -6993,7 +8067,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2023,
@@ -7006,7 +8082,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2265,
@@ -7019,7 +8097,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2114,
@@ -7032,7 +8112,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3023,
@@ -7045,7 +8127,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2083,
@@ -7058,7 +8142,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 874,
@@ -7071,7 +8157,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 112.0,
+   "atv": null
   },
   {
    "id": 886,
@@ -7084,7 +8172,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 96.4,
+   "atv": 88.4
   },
   {
    "id": 892,
@@ -7097,7 +8187,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 97.5,
-   "spr": 20.1
+   "spr": 20.1,
+   "mtv": 116.8,
+   "atv": 104.6
   },
   {
    "id": 887,
@@ -7110,7 +8202,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 116.0,
+   "atv": null
   },
   {
    "id": 2200,
@@ -7123,7 +8217,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 867,
@@ -7136,7 +8232,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 869,
@@ -7149,7 +8247,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 835,
@@ -7162,7 +8262,9 @@
    "hh": 35.7,
    "bar": 7.1,
    "sws": 109,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 138.7,
+   "atv": 138.4
   },
   {
    "id": 834,
@@ -7175,7 +8277,9 @@
    "hh": 12.1,
    "bar": 6.1,
    "sws": 109.4,
-   "spr": 31
+   "spr": 31,
+   "mtv": 153.2,
+   "atv": 137.6
   },
   {
    "id": 895,
@@ -7188,7 +8292,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.6,
+   "atv": 104.1
   },
   {
    "id": 238,
@@ -7201,7 +8307,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 100.9,
+   "atv": null
   },
   {
    "id": 783,
@@ -7214,7 +8322,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 849,
@@ -7227,7 +8337,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 97.4,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 126.0,
+   "atv": 115.2
   },
   {
    "id": 2244,
@@ -7240,7 +8352,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3702,
@@ -7253,7 +8367,9 @@
    "hh": 32.9,
    "bar": 8.2,
    "sws": 110.9,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 157.4,
+   "atv": 137.3
   },
   {
    "id": 843,
@@ -7266,7 +8382,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2222,
@@ -7279,7 +8397,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2179,
@@ -7292,7 +8412,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 883,
@@ -7305,7 +8427,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 85.6,
+   "atv": null
   },
   {
    "id": 862,
@@ -7318,7 +8442,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 80.3,
+   "atv": null
   },
   {
    "id": 829,
@@ -7331,7 +8457,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2862,
@@ -7344,7 +8472,9 @@
    "hh": 16.7,
    "bar": 0,
    "sws": 118.1,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 139.0,
+   "atv": 133.6
   },
   {
    "id": 3010,
@@ -7357,7 +8487,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2904,
@@ -7370,7 +8502,9 @@
    "hh": 28.6,
    "bar": 0,
    "sws": 99.5,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 120.7,
+   "atv": 117.0
   },
   {
    "id": 860,
@@ -7383,7 +8517,9 @@
    "hh": 29.6,
    "bar": 3.7,
    "sws": 112.2,
-   "spr": 29.8
+   "spr": 29.8,
+   "mtv": 126.3,
+   "atv": 109.1
   },
   {
    "id": 877,
@@ -7396,7 +8532,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 873,
@@ -7409,7 +8547,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3701,
@@ -7422,7 +8562,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 48.3,
+   "atv": null
   },
   {
    "id": 2072,
@@ -7435,7 +8577,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.5,
+   "atv": null
   },
   {
    "id": 832,
@@ -7448,7 +8592,9 @@
    "hh": 40.5,
    "bar": 8.1,
    "sws": 116.2,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 152.2,
+   "atv": 140.5
   },
   {
    "id": 2000,
@@ -7461,7 +8607,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 861,
@@ -7474,7 +8622,9 @@
    "hh": 45.5,
    "bar": 13.6,
    "sws": 106.5,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 122.8,
+   "atv": 117.3
   },
   {
    "id": 856,
@@ -7487,7 +8637,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 93.3,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 132.0,
+   "atv": 101.9
   },
   {
    "id": 888,
@@ -7500,7 +8652,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.2,
+   "atv": null
   },
   {
    "id": 846,
@@ -7513,7 +8667,9 @@
    "hh": 4.4,
    "bar": 0,
    "sws": 100.6,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 127.1,
+   "atv": 120.2
   },
   {
    "id": 891,
@@ -7526,7 +8682,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 126.3,
+   "atv": 104.0
   },
   {
    "id": 839,
@@ -7539,7 +8697,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 830,
@@ -7552,7 +8712,9 @@
    "hh": 39.4,
    "bar": 15.2,
    "sws": 108.1,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 119.9,
+   "atv": 112.0
   },
   {
    "id": 2293,
@@ -7565,7 +8727,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2178,
@@ -7578,7 +8742,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 28,
@@ -7591,7 +8757,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 49.7,
+   "atv": null
   },
   {
    "id": 896,
@@ -7604,7 +8772,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.6,
+   "atv": null
   },
   {
    "id": 2526,
@@ -7617,7 +8787,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 121.3,
+   "atv": null
   },
   {
    "id": 768,
@@ -7630,7 +8802,9 @@
    "hh": 20,
    "bar": 0.5,
    "sws": 106.1,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 125.4,
+   "atv": 118.4
   },
   {
    "id": 775,
@@ -7643,7 +8817,9 @@
    "hh": 43.5,
    "bar": 6,
    "sws": 115.7,
-   "spr": 33.7
+   "spr": 33.7,
+   "mtv": 128.6,
+   "atv": 102.4
   },
   {
    "id": 790,
@@ -7656,7 +8832,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.2,
+   "atv": null
   },
   {
    "id": 762,
@@ -7669,7 +8847,9 @@
    "hh": 26.7,
    "bar": 3.4,
    "sws": 109.9,
-   "spr": 33.7
+   "spr": 33.7,
+   "mtv": 154.7,
+   "atv": 129.1
   },
   {
    "id": 3691,
@@ -7682,7 +8862,9 @@
    "hh": null,
    "bar": null,
    "sws": 96.2,
-   "spr": null
+   "spr": null,
+   "mtv": 113.0,
+   "atv": 92.7
   },
   {
    "id": 1038,
@@ -7695,7 +8877,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 95.1,
+   "atv": 69.0
   },
   {
    "id": 759,
@@ -7708,7 +8892,9 @@
    "hh": 29,
    "bar": 1.2,
    "sws": 103.2,
-   "spr": 34.5
+   "spr": 34.5,
+   "mtv": 134.2,
+   "atv": 122.5
   },
   {
    "id": 742,
@@ -7721,7 +8907,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 793,
@@ -7734,7 +8922,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 58.6,
+   "atv": null
   },
   {
    "id": 769,
@@ -7747,7 +8937,9 @@
    "hh": 18.8,
    "bar": 0,
    "sws": 100.9,
-   "spr": 33
+   "spr": 33,
+   "mtv": 121.3,
+   "atv": 109.1
   },
   {
    "id": 2937,
@@ -7760,7 +8952,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 130.7,
+   "atv": 113.0
   },
   {
    "id": 212,
@@ -7773,7 +8967,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 110.2,
-   "spr": 33.7
+   "spr": 33.7,
+   "mtv": 107.3,
+   "atv": 98.7
   },
   {
    "id": 778,
@@ -7786,7 +8982,9 @@
    "hh": 12,
    "bar": 1.3,
    "sws": 107.8,
-   "spr": 36.2
+   "spr": 36.2,
+   "mtv": 125.9,
+   "atv": 121.7
   },
   {
    "id": 3689,
@@ -7799,7 +8997,9 @@
    "hh": 44.4,
    "bar": 16.1,
    "sws": 117.5,
-   "spr": 35.3
+   "spr": 35.3,
+   "mtv": 150.0,
+   "atv": 138.2
   },
   {
    "id": 2960,
@@ -7812,7 +9012,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 67.9,
+   "atv": null
   },
   {
    "id": 795,
@@ -7825,7 +9027,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 94.0,
+   "atv": 85.0
   },
   {
    "id": 777,
@@ -7838,7 +9042,9 @@
    "hh": 28.1,
    "bar": 1,
    "sws": 109,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 128.4,
+   "atv": 121.2
   },
   {
    "id": 753,
@@ -7851,7 +9057,9 @@
    "hh": 25.8,
    "bar": 2.1,
    "sws": 106.1,
-   "spr": 36.2
+   "spr": 36.2,
+   "mtv": 151.0,
+   "atv": 136.3
   },
   {
    "id": 3186,
@@ -7864,7 +9072,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.1,
+   "atv": 102.4
   },
   {
    "id": 2845,
@@ -7877,7 +9087,9 @@
    "hh": 18.2,
    "bar": 0,
    "sws": 109.6,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 133.1,
+   "atv": 128.6
   },
   {
    "id": 809,
@@ -7890,7 +9102,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 105.1,
-   "spr": 26.6
+   "spr": 26.6,
+   "mtv": 116.7,
+   "atv": 112.2
   },
   {
    "id": 754,
@@ -7903,7 +9117,9 @@
    "hh": 42.6,
    "bar": 7.8,
    "sws": 107,
-   "spr": 32.9
+   "spr": 32.9,
+   "mtv": 158.2,
+   "atv": 144.4
   },
   {
    "id": 764,
@@ -7916,7 +9132,9 @@
    "hh": 17.3,
    "bar": 0,
    "sws": 103.5,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 136.5,
+   "atv": 119.6
   },
   {
    "id": 750,
@@ -7929,7 +9147,9 @@
    "hh": 37,
    "bar": 2.5,
    "sws": 109.9,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 157.1,
+   "atv": 148.2
   },
   {
    "id": 3690,
@@ -7942,7 +9162,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 120.2,
+   "atv": 110.9
   },
   {
    "id": 779,
@@ -7955,7 +9177,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 109.1,
-   "spr": 27.4
+   "spr": 27.4,
+   "mtv": 104.3,
+   "atv": 103.6
   },
   {
    "id": 807,
@@ -7968,7 +9192,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 120.9,
+   "atv": 115.2
   },
   {
    "id": 2888,
@@ -7981,7 +9207,9 @@
    "hh": 19.1,
    "bar": 0,
    "sws": 105.9,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 125.5,
+   "atv": 123.3
   },
   {
    "id": 1984,
@@ -7994,7 +9222,9 @@
    "hh": 35.5,
    "bar": 5.5,
    "sws": 112,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 149.5,
+   "atv": 127.9
   },
   {
    "id": 4583,
@@ -8007,7 +9237,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2151,
@@ -8020,7 +9252,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 782,
@@ -8033,7 +9267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 776,
@@ -8046,7 +9282,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 118.9,
-   "spr": 28.8
+   "spr": 28.8,
+   "mtv": 132.4,
+   "atv": 126.0
   },
   {
    "id": 4580,
@@ -8059,7 +9297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 763,
@@ -8072,7 +9312,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 105.6,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 127.9,
+   "atv": 119.4
   },
   {
    "id": 2800,
@@ -8085,7 +9327,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 792,
@@ -8098,7 +9342,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 101.4,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 104.8,
+   "atv": 93.7
   },
   {
    "id": 805,
@@ -8111,7 +9357,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 794,
@@ -8124,7 +9372,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 92.2,
+   "atv": 89.6
   },
   {
    "id": 801,
@@ -8137,7 +9387,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 109.3,
+   "atv": null
   },
   {
    "id": 1994,
@@ -8150,7 +9402,9 @@
    "hh": 4.9,
    "bar": 0,
    "sws": 103.3,
-   "spr": 29
+   "spr": 29,
+   "mtv": 119.9,
+   "atv": 115.7
   },
   {
    "id": 788,
@@ -8163,7 +9417,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2772,
@@ -8176,7 +9432,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 770,
@@ -8189,7 +9447,9 @@
    "hh": 36.2,
    "bar": 6.9,
    "sws": 115.1,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 111.8,
+   "atv": 108.1
   },
   {
    "id": 757,
@@ -8202,7 +9462,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 114.3,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 143.7,
+   "atv": 142.1
   },
   {
    "id": 2759,
@@ -8215,7 +9477,9 @@
    "hh": 36.7,
    "bar": 12.2,
    "sws": 117.2,
-   "spr": 27.3
+   "spr": 27.3,
+   "mtv": 84.0,
+   "atv": 81.3
   },
   {
    "id": 3000,
@@ -8228,7 +9492,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 187,
@@ -8241,7 +9507,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 98.8,
+   "atv": null
   },
   {
    "id": 551,
@@ -8254,7 +9522,9 @@
    "hh": 41.8,
    "bar": 5.9,
    "sws": 114.4,
-   "spr": 34.2
+   "spr": 34.2,
+   "mtv": 170.4,
+   "atv": 157.9
   },
   {
    "id": 756,
@@ -8267,7 +9537,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 786,
@@ -8280,7 +9552,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 86.7,
+   "atv": null
   },
   {
    "id": 2204,
@@ -8293,7 +9567,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2118,
@@ -8306,7 +9582,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 118.9,
+   "atv": 116.7
   },
   {
    "id": 766,
@@ -8319,7 +9597,9 @@
    "hh": 40.6,
    "bar": 12.5,
    "sws": 117,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 117.3,
+   "atv": 98.2
   },
   {
    "id": 787,
@@ -8332,7 +9612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3083,
@@ -8345,7 +9627,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 808,
@@ -8358,7 +9642,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 84.8,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 117.8,
+   "atv": 116.2
   },
   {
    "id": 781,
@@ -8371,7 +9657,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 812,
@@ -8384,7 +9672,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 94.5,
-   "spr": 15.2
+   "spr": 15.2,
+   "mtv": 122.3,
+   "atv": 98.8
   },
   {
    "id": 791,
@@ -8397,7 +9687,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2096,
@@ -8410,7 +9702,9 @@
    "hh": 20,
    "bar": 20,
    "sws": 114.6,
-   "spr": 28.7
+   "spr": 28.7,
+   "mtv": 139.2,
+   "atv": 129.2
   },
   {
    "id": 2065,
@@ -8423,7 +9717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 746,
@@ -8436,7 +9732,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 751,
@@ -8449,7 +9747,9 @@
    "hh": 11.1,
    "bar": 0,
    "sws": 106.2,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 153.0,
+   "atv": 143.4
   },
   {
    "id": 174,
@@ -8462,7 +9762,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 46,
@@ -8475,7 +9777,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.1,
+   "atv": 118.0
   },
   {
    "id": 803,
@@ -8488,7 +9792,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2895,
@@ -8501,7 +9807,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 114.6,
-   "spr": 29.7
+   "spr": 29.7,
+   "mtv": 119.6,
+   "atv": 98.8
   },
   {
    "id": 760,
@@ -8514,7 +9822,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2780,
@@ -8527,7 +9837,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3081,
@@ -8540,7 +9852,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 761,
@@ -8553,7 +9867,9 @@
    "hh": 10.5,
    "bar": 0,
    "sws": 112.5,
-   "spr": 31
+   "spr": 31,
+   "mtv": 130.0,
+   "atv": 127.6
   },
   {
    "id": 796,
@@ -8566,7 +9882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 71.0,
+   "atv": null
   },
   {
    "id": 2289,
@@ -8579,7 +9897,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2239,
@@ -8592,7 +9912,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3692,
@@ -8605,7 +9927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 789,
@@ -8618,7 +9942,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 86.3,
+   "atv": null
   },
   {
    "id": 780,
@@ -8631,7 +9957,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 752,
@@ -8644,7 +9972,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 132,
@@ -8657,7 +9987,9 @@
    "hh": 18.2,
    "bar": 4.5,
    "sws": 105.3,
-   "spr": 27
+   "spr": 27,
+   "mtv": 121.7,
+   "atv": 120.1
   },
   {
    "id": 2149,
@@ -8670,7 +10002,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 106.4,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 117.2,
+   "atv": 113.9
   },
   {
    "id": 2174,
@@ -8683,7 +10017,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 111.0,
+   "atv": null
   },
   {
    "id": 952,
@@ -8696,7 +10032,9 @@
    "hh": 24.4,
    "bar": 2.2,
    "sws": 112.7,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 128.6,
+   "atv": 122.0
   },
   {
    "id": 961,
@@ -8709,7 +10047,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 112.3,
-   "spr": 26.6
+   "spr": 26.6,
+   "mtv": 120.5,
+   "atv": 109.3
   },
   {
    "id": 2282,
@@ -8722,7 +10062,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 93.0,
+   "atv": 86.4
   },
   {
    "id": 959,
@@ -8735,7 +10077,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 101.9,
+   "atv": null
   },
   {
    "id": 938,
@@ -8748,7 +10092,9 @@
    "hh": 55.3,
    "bar": 10.5,
    "sws": 111.4,
-   "spr": 28.7
+   "spr": 28.7,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 983,
@@ -8761,7 +10107,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 70.5,
-   "spr": 31
+   "spr": 31,
+   "mtv": 115.4,
+   "atv": 114.6
   },
   {
    "id": 926,
@@ -8774,7 +10122,9 @@
    "hh": 30.8,
    "bar": 2.4,
    "sws": 107.8,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 151.8,
+   "atv": 137.3
   },
   {
    "id": 947,
@@ -8787,7 +10137,9 @@
    "hh": 15.9,
    "bar": 0,
    "sws": 101.2,
-   "spr": 32.9
+   "spr": 32.9,
+   "mtv": 141.1,
+   "atv": 128.1
   },
   {
    "id": 2070,
@@ -8800,7 +10152,9 @@
    "hh": 41.5,
    "bar": 9.7,
    "sws": 112.2,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 123.3,
+   "atv": 120.2
   },
   {
    "id": 976,
@@ -8813,7 +10167,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 127.0,
+   "atv": 95.9
   },
   {
    "id": 949,
@@ -8826,7 +10182,9 @@
    "hh": 35.1,
    "bar": 2.6,
    "sws": 109.3,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 126.3,
+   "atv": 114.6
   },
   {
    "id": 924,
@@ -8839,7 +10197,9 @@
    "hh": 25.5,
    "bar": 1.4,
    "sws": 111.4,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 150.8,
+   "atv": 138.2
   },
   {
    "id": 2103,
@@ -8852,7 +10212,9 @@
    "hh": 46.7,
    "bar": 7.1,
    "sws": 116.7,
-   "spr": 32.5
+   "spr": 32.5,
+   "mtv": 137.9,
+   "atv": 133.7
   },
   {
    "id": 922,
@@ -8865,7 +10227,9 @@
    "hh": 28.8,
    "bar": 4.6,
    "sws": 107.8,
-   "spr": 33
+   "spr": 33,
+   "mtv": 186.5,
+   "atv": 138.1
   },
   {
    "id": 987,
@@ -8878,7 +10242,9 @@
    "hh": 100,
    "bar": 0,
    "sws": 106.1,
-   "spr": 27.6
+   "spr": 27.6,
+   "mtv": 121.3,
+   "atv": 115.6
   },
   {
    "id": 438,
@@ -8891,7 +10257,9 @@
    "hh": 27,
    "bar": 3.1,
    "sws": 105.7,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 146.6,
+   "atv": 131.0
   },
   {
    "id": 958,
@@ -8904,7 +10272,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 72.1,
+   "atv": null
   },
   {
    "id": 882,
@@ -8917,7 +10287,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2915,
@@ -8930,7 +10302,9 @@
    "hh": 34.7,
    "bar": 4.5,
    "sws": 108.6,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 132.3,
+   "atv": 126.2
   },
   {
    "id": 957,
@@ -8943,7 +10317,9 @@
    "hh": 32.1,
    "bar": 1.9,
    "sws": 105.6,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 138.2,
+   "atv": 129.9
   },
   {
    "id": 939,
@@ -8956,7 +10332,9 @@
    "hh": 6.8,
    "bar": 0,
    "sws": 93.2,
-   "spr": 33
+   "spr": 33,
+   "mtv": 139.2,
+   "atv": 125.0
   },
   {
    "id": 982,
@@ -8969,7 +10347,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.6,
+   "atv": null
   },
   {
    "id": 555,
@@ -8982,7 +10362,9 @@
    "hh": 11.5,
    "bar": 0,
    "sws": 104.3,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 132.4,
+   "atv": 121.0
   },
   {
    "id": 2089,
@@ -8995,7 +10377,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 72.7,
+   "atv": null
   },
   {
    "id": 2125,
@@ -9008,7 +10392,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 106.9,
+   "atv": null
   },
   {
    "id": 3698,
@@ -9021,7 +10407,9 @@
    "hh": 40.5,
    "bar": 11.1,
    "sws": 121.2,
-   "spr": 33.3
+   "spr": 33.3,
+   "mtv": 164.3,
+   "atv": 146.3
   },
   {
    "id": 974,
@@ -9034,7 +10422,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 845,
@@ -9047,7 +10437,9 @@
    "hh": 24.6,
    "bar": 4.9,
    "sws": 112.5,
-   "spr": 32.6
+   "spr": 32.6,
+   "mtv": 133.9,
+   "atv": 115.6
   },
   {
    "id": 936,
@@ -9060,7 +10452,9 @@
    "hh": null,
    "bar": null,
    "sws": 101.9,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 132.8,
+   "atv": null
   },
   {
    "id": 979,
@@ -9073,7 +10467,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 107.3,
-   "spr": 23.8
+   "spr": 23.8,
+   "mtv": 125.4,
+   "atv": 114.4
   },
   {
    "id": 4467,
@@ -9086,7 +10482,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3729,
@@ -9099,7 +10497,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 929,
@@ -9112,7 +10512,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2122,
@@ -9125,7 +10527,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 116.2,
+   "atv": null
   },
   {
    "id": 4581,
@@ -9138,7 +10542,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 985,
@@ -9151,7 +10557,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3076,
@@ -9164,7 +10572,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 969,
@@ -9177,7 +10587,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 82.6,
+   "atv": null
   },
   {
    "id": 2861,
@@ -9190,7 +10602,9 @@
    "hh": 41.7,
    "bar": 0,
    "sws": 115.2,
-   "spr": 32
+   "spr": 32,
+   "mtv": 130.5,
+   "atv": 128.6
   },
   {
    "id": 3006,
@@ -9203,7 +10617,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2285,
@@ -9216,7 +10632,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3710,
@@ -9229,7 +10647,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 85,
@@ -9242,7 +10662,9 @@
    "hh": 17.2,
    "bar": 0,
    "sws": 107.3,
-   "spr": 33.3
+   "spr": 33.3,
+   "mtv": 133.6,
+   "atv": 128.7
   },
   {
    "id": 3121,
@@ -9255,7 +10677,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2154,
@@ -9268,7 +10692,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 935,
@@ -9281,7 +10707,9 @@
    "hh": 16.7,
    "bar": 3.8,
    "sws": 108,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 146.9,
+   "atv": 137.6
   },
   {
    "id": 2255,
@@ -9294,7 +10722,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2808,
@@ -9307,7 +10737,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3712,
@@ -9320,7 +10752,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 111.2,
-   "spr": 25.7
+   "spr": 25.7,
+   "mtv": 111.2,
+   "atv": 110.9
   },
   {
    "id": 2109,
@@ -9333,7 +10767,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2184,
@@ -9346,7 +10782,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2999,
@@ -9359,7 +10797,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2237,
@@ -9372,7 +10812,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2004,
@@ -9385,7 +10827,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2812,
@@ -9398,7 +10842,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2165,
@@ -9411,7 +10857,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 975,
@@ -9424,7 +10872,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3048,
@@ -9437,7 +10887,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2181,
@@ -9450,7 +10902,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2075,
@@ -9463,7 +10917,9 @@
    "hh": 42.9,
    "bar": 7.1,
    "sws": 116.2,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 139.7,
+   "atv": 97.0
   },
   {
    "id": 157,
@@ -9476,7 +10932,9 @@
    "hh": 20.9,
    "bar": 1.1,
    "sws": 100.9,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 140.7,
+   "atv": 129.9
   },
   {
    "id": 3707,
@@ -9489,7 +10947,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 916,
@@ -9502,7 +10962,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3699,
@@ -9515,7 +10977,9 @@
    "hh": 35.5,
    "bar": 10.5,
    "sws": 116,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 143.7,
+   "atv": 138.1
   },
   {
    "id": 2161,
@@ -9528,7 +10992,9 @@
    "hh": 5.6,
    "bar": 5.6,
    "sws": 99.8,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 137.4,
+   "atv": 121.2
   },
   {
    "id": 973,
@@ -9541,7 +11007,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 115.9,
+   "atv": 99.0
   },
   {
    "id": 3709,
@@ -9554,7 +11022,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2061,
@@ -9567,7 +11037,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2022,
@@ -9580,7 +11052,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": 26.2
+   "spr": 26.2,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 954,
@@ -9593,7 +11067,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3004,
@@ -9606,7 +11082,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2180,
@@ -9619,7 +11097,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 933,
@@ -9632,7 +11112,9 @@
    "hh": 50,
    "bar": 0,
    "sws": 116.7,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 96.2,
+   "atv": null
   },
   {
    "id": 965,
@@ -9645,7 +11127,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2251,
@@ -9658,7 +11142,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3711,
@@ -9671,7 +11157,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2218,
@@ -9684,7 +11172,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 970,
@@ -9697,7 +11187,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 50.7,
+   "atv": null
   },
   {
    "id": 963,
@@ -9710,7 +11202,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 98.2,
+   "atv": null
   },
   {
    "id": 669,
@@ -9723,7 +11217,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 105.9,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 114.1,
+   "atv": 104.0
   },
   {
    "id": 2084,
@@ -9736,7 +11232,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2221,
@@ -9749,7 +11247,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 964,
@@ -9762,7 +11262,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 105.9,
+   "atv": null
   },
   {
    "id": 932,
@@ -9775,7 +11277,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 103.2,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2007,
@@ -9788,7 +11292,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 980,
@@ -9801,7 +11307,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 91.9,
+   "atv": null
   },
   {
    "id": 978,
@@ -9814,7 +11322,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 121.7,
+   "atv": null
   },
   {
    "id": 944,
@@ -9827,7 +11337,9 @@
    "hh": 19.1,
    "bar": 2.9,
    "sws": 105.7,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 139.7,
+   "atv": 132.0
   },
   {
    "id": 3708,
@@ -9840,7 +11352,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2967,
@@ -9853,7 +11367,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 109.4,
+   "atv": null
   },
   {
    "id": 951,
@@ -9866,7 +11382,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 96.1,
-   "spr": 31
+   "spr": 31,
+   "mtv": 113.9,
+   "atv": 110.6
   },
   {
    "id": 3062,
@@ -9879,7 +11397,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 934,
@@ -9892,7 +11412,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2150,
@@ -9905,7 +11427,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 984,
@@ -9918,7 +11442,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.6,
+   "atv": null
   },
   {
    "id": 2214,
@@ -9931,7 +11457,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.6,
+   "atv": null
   },
   {
    "id": 953,
@@ -9944,7 +11472,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 43,
@@ -9957,7 +11487,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3700,
@@ -9970,7 +11502,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 988,
@@ -9983,7 +11517,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 99.1,
-   "spr": 24.2
+   "spr": 24.2,
+   "mtv": 104.6,
+   "atv": 96.2
   },
   {
    "id": 972,
@@ -9996,7 +11532,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 110.2,
+   "atv": null
   },
   {
    "id": 956,
@@ -10009,7 +11547,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 4466,
@@ -10022,7 +11562,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 115.7,
+   "atv": 105.3
   },
   {
    "id": 3075,
@@ -10035,7 +11577,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 108.1,
-   "spr": 29.1
+   "spr": 29.1,
+   "mtv": 122.1,
+   "atv": 119.3
   },
   {
    "id": 466,
@@ -10048,7 +11592,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 53.4,
+   "atv": null
   },
   {
    "id": 457,
@@ -10061,7 +11607,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 88.4,
+   "atv": 87.2
   },
   {
    "id": 424,
@@ -10074,7 +11622,9 @@
    "hh": 30.8,
    "bar": 5.8,
    "sws": 113.8,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 160.9,
+   "atv": 155.8
   },
   {
    "id": 450,
@@ -10087,7 +11637,9 @@
    "hh": 20.3,
    "bar": 0,
    "sws": 106.2,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 175.7,
+   "atv": 126.2
   },
   {
    "id": 449,
@@ -10100,7 +11652,9 @@
    "hh": 34.7,
    "bar": 4.8,
    "sws": 109.8,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 138.9,
+   "atv": 126.8
   },
   {
    "id": 439,
@@ -10113,7 +11667,9 @@
    "hh": 41,
    "bar": 6.5,
    "sws": 107.7,
-   "spr": 35.5
+   "spr": 35.5,
+   "mtv": 132.3,
+   "atv": 122.8
   },
   {
    "id": 470,
@@ -10126,7 +11682,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 83.8,
+   "atv": null
   },
   {
    "id": 464,
@@ -10139,7 +11697,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 106.7,
+   "atv": null
   },
   {
    "id": 767,
@@ -10152,7 +11712,9 @@
    "hh": 25.2,
    "bar": 0,
    "sws": 101.7,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 136.2,
+   "atv": 120.1
   },
   {
    "id": 444,
@@ -10165,7 +11727,9 @@
    "hh": 20,
    "bar": 2.9,
    "sws": 109.4,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 123.8,
+   "atv": 96.9
   },
   {
    "id": 469,
@@ -10178,7 +11742,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 97.7,
+   "atv": 93.8
   },
   {
    "id": 2835,
@@ -10191,7 +11757,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2153,
@@ -10204,7 +11772,9 @@
    "hh": 26.1,
    "bar": 4.3,
    "sws": 106.9,
-   "spr": 32
+   "spr": 32,
+   "mtv": 130.0,
+   "atv": 124.7
   },
   {
    "id": 2024,
@@ -10217,7 +11787,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 425,
@@ -10230,7 +11802,9 @@
    "hh": 45.3,
    "bar": 13,
    "sws": 117.5,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 151.6,
+   "atv": 135.3
   },
   {
    "id": 433,
@@ -10243,7 +11817,9 @@
    "hh": 29.3,
    "bar": 2.5,
    "sws": 108,
-   "spr": 33
+   "spr": 33,
+   "mtv": 162.5,
+   "atv": 148.1
   },
   {
    "id": 473,
@@ -10256,7 +11832,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 120.9,
+   "atv": 112.8
   },
   {
    "id": 3072,
@@ -10269,7 +11847,9 @@
    "hh": 40,
    "bar": 0,
    "sws": 111.4,
-   "spr": 29
+   "spr": 29,
+   "mtv": 132.0,
+   "atv": null
   },
   {
    "id": 2801,
@@ -10282,7 +11862,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 47.8,
+   "atv": null
   },
   {
    "id": 434,
@@ -10295,7 +11877,9 @@
    "hh": 38.4,
    "bar": 10.6,
    "sws": 110.1,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 121.7,
+   "atv": 110.1
   },
   {
    "id": 1005,
@@ -10308,7 +11892,9 @@
    "hh": 42.5,
    "bar": 14.9,
    "sws": 118.3,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 148.7,
+   "atv": 132.3
   },
   {
    "id": 2841,
@@ -10321,7 +11907,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 441,
@@ -10334,7 +11922,9 @@
    "hh": 9.1,
    "bar": 0,
    "sws": 98.5,
-   "spr": 33.4
+   "spr": 33.4,
+   "mtv": 139.4,
+   "atv": 120.5
   },
   {
    "id": 1985,
@@ -10347,7 +11937,9 @@
    "hh": 38.8,
    "bar": 4.9,
    "sws": 112.8,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 154.2,
+   "atv": 139.5
   },
   {
    "id": 445,
@@ -10360,7 +11952,9 @@
    "hh": 36.1,
    "bar": 4.2,
    "sws": 108,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 130.7,
+   "atv": 126.5
   },
   {
    "id": 427,
@@ -10373,7 +11967,9 @@
    "hh": 24.3,
    "bar": 0,
    "sws": 110.9,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 144.7,
+   "atv": 137.9
   },
   {
    "id": 477,
@@ -10386,7 +11982,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 66.8,
+   "atv": null
   },
   {
    "id": 276,
@@ -10399,7 +11997,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 112.3,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 113.0,
+   "atv": 109.1
   },
   {
    "id": 471,
@@ -10412,7 +12012,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2211,
@@ -10425,7 +12027,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 107.5,
-   "spr": 30.1
+   "spr": 30.1,
+   "mtv": 123.0,
+   "atv": 100.1
   },
   {
    "id": 482,
@@ -10438,7 +12042,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 426,
@@ -10451,7 +12057,9 @@
    "hh": 29.4,
    "bar": 4.4,
    "sws": 111.7,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 154.2,
+   "atv": 132.9
   },
   {
    "id": 479,
@@ -10464,7 +12072,9 @@
    "hh": null,
    "bar": null,
    "sws": 123.6,
-   "spr": null
+   "spr": null,
+   "mtv": 113.9,
+   "atv": 86.1
   },
   {
    "id": 432,
@@ -10477,7 +12087,9 @@
    "hh": 10,
    "bar": 0,
    "sws": 97.5,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 86.1,
+   "atv": null
   },
   {
    "id": 443,
@@ -10490,7 +12102,9 @@
    "hh": 4.9,
    "bar": 0,
    "sws": 95.8,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 138.2,
+   "atv": 125.7
   },
   {
    "id": 608,
@@ -10503,7 +12117,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 455,
@@ -10516,7 +12132,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 97.2,
-   "spr": 19.2
+   "spr": 19.2,
+   "mtv": 122.6,
+   "atv": 119.9
   },
   {
    "id": 3133,
@@ -10529,7 +12147,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3697,
@@ -10542,7 +12162,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 492,
@@ -10555,7 +12177,9 @@
    "hh": null,
    "bar": null,
    "sws": 100.4,
-   "spr": null
+   "spr": null,
+   "mtv": 118.8,
+   "atv": 113.6
   },
   {
    "id": 2271,
@@ -10568,7 +12192,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2148,
@@ -10581,7 +12207,9 @@
    "hh": 75,
    "bar": 0,
    "sws": 107.2,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 105.1,
+   "atv": 92.5
   },
   {
    "id": 429,
@@ -10594,7 +12222,9 @@
    "hh": 37.5,
    "bar": 6.2,
    "sws": 107.5,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2247,
@@ -10607,7 +12237,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2190,
@@ -10620,7 +12252,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 483,
@@ -10633,7 +12267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 129.1,
+   "atv": null
   },
   {
    "id": 3123,
@@ -10646,7 +12282,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 467,
@@ -10659,7 +12297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 465,
@@ -10672,7 +12312,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.0,
+   "atv": null
   },
   {
    "id": 420,
@@ -10685,7 +12327,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 103.2,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 121.2,
+   "atv": 117.0
   },
   {
    "id": 440,
@@ -10698,7 +12342,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2885,
@@ -10711,7 +12357,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2168,
@@ -10724,7 +12372,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 461,
@@ -10737,7 +12387,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 106,
@@ -10750,7 +12402,9 @@
    "hh": 33.3,
    "bar": 0,
    "sws": 113.3,
-   "spr": 24.9
+   "spr": 24.9,
+   "mtv": 118.3,
+   "atv": 111.4
   },
   {
    "id": 2055,
@@ -10763,7 +12417,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2047,
@@ -10776,7 +12432,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 460,
@@ -10789,7 +12447,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 113.3,
+   "atv": 101.5
   },
   {
    "id": 454,
@@ -10802,7 +12462,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2143,
@@ -10815,7 +12477,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 487,
@@ -10828,7 +12492,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2246,
@@ -10841,7 +12507,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 484,
@@ -10854,7 +12522,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 442,
@@ -10867,7 +12537,9 @@
    "hh": 41.2,
    "bar": 0,
    "sws": 107.2,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 138.4,
+   "atv": 124.9
   },
   {
    "id": 431,
@@ -10880,7 +12552,9 @@
    "hh": 40.2,
    "bar": 14.1,
    "sws": 118.4,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 448,
@@ -10893,7 +12567,9 @@
    "hh": 38.6,
    "bar": 7.6,
    "sws": 109.8,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 135.5,
+   "atv": 123.8
   },
   {
    "id": 2232,
@@ -10906,7 +12582,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2012,
@@ -10919,7 +12597,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 447,
@@ -10932,7 +12612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 458,
@@ -10945,7 +12627,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 58.7,
+   "atv": null
   },
   {
    "id": 481,
@@ -10958,7 +12642,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 74.4,
+   "atv": null
   },
   {
    "id": 600,
@@ -10971,7 +12657,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.3,
+   "atv": null
   },
   {
    "id": 2958,
@@ -10984,7 +12672,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 102.4,
-   "spr": 27.2
+   "spr": 27.2,
+   "mtv": 126.2,
+   "atv": 100.1
   },
   {
    "id": 3703,
@@ -10997,7 +12687,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 66.8,
+   "atv": null
   },
   {
    "id": 2005,
@@ -11010,7 +12702,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 49.1,
+   "atv": null
   },
   {
    "id": 2259,
@@ -11023,7 +12717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 456,
@@ -11036,7 +12732,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 74.0,
+   "atv": null
   },
   {
    "id": 2205,
@@ -11049,7 +12747,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 480,
@@ -11062,7 +12762,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 98.0,
+   "atv": null
   },
   {
    "id": 2003,
@@ -11075,7 +12777,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 435,
@@ -11088,7 +12792,9 @@
    "hh": 25,
    "bar": 0,
    "sws": 106.2,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 128.9,
+   "atv": 127.0
   },
   {
    "id": 489,
@@ -11101,7 +12807,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3138,
@@ -11114,7 +12822,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 428,
@@ -11127,7 +12837,9 @@
    "hh": 25,
    "bar": 6.2,
    "sws": 111,
-   "spr": 32.6
+   "spr": 32.6,
+   "mtv": 148.7,
+   "atv": 120.4
   },
   {
    "id": 478,
@@ -11140,7 +12852,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 106.7,
+   "atv": 102.0
   },
   {
    "id": 3704,
@@ -11153,7 +12867,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.1,
-   "spr": 13.3
+   "spr": 13.3,
+   "mtv": 111.5,
+   "atv": 68.1
   },
   {
    "id": 663,
@@ -11166,7 +12882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 102.4,
+   "atv": 100.1
   },
   {
    "id": 700,
@@ -11179,7 +12897,9 @@
    "hh": 30.3,
    "bar": 4.3,
    "sws": 105.6,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 134.7,
+   "atv": 127.9
   },
   {
    "id": 686,
@@ -11192,7 +12912,9 @@
    "hh": 28.2,
    "bar": 2.6,
    "sws": 113.1,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 146.1,
+   "atv": 139.0
   },
   {
    "id": 704,
@@ -11205,7 +12927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 117.0,
+   "atv": 101.4
   },
   {
    "id": 685,
@@ -11218,7 +12942,9 @@
    "hh": 20,
    "bar": 0,
    "sws": 103,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 137.1,
+   "atv": 127.9
   },
   {
    "id": 708,
@@ -11231,7 +12957,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 94.8,
+   "atv": null
   },
   {
    "id": 2079,
@@ -11244,7 +12972,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 128.4,
+   "atv": null
   },
   {
    "id": 695,
@@ -11257,7 +12987,9 @@
    "hh": 37.5,
    "bar": 0,
    "sws": 103.8,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 132.1,
+   "atv": 129.7
   },
   {
    "id": 678,
@@ -11270,7 +13002,9 @@
    "hh": 10.4,
    "bar": 0.5,
    "sws": 99,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 149.5,
+   "atv": 141.9
   },
   {
    "id": 698,
@@ -11283,7 +13017,9 @@
    "hh": 16.7,
    "bar": 0,
    "sws": 108.1,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 129.9,
+   "atv": 127.5
   },
   {
    "id": 670,
@@ -11296,7 +13032,9 @@
    "hh": 17.6,
    "bar": 0,
    "sws": 115.1,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 142.9,
+   "atv": 136.8
   },
   {
    "id": 687,
@@ -11309,7 +13047,9 @@
    "hh": 37.5,
    "bar": 0,
    "sws": 104,
-   "spr": 28
+   "spr": 28,
+   "mtv": 111.5,
+   "atv": 94.0
   },
   {
    "id": 2155,
@@ -11322,7 +13062,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 46.3,
+   "atv": null
   },
   {
    "id": 677,
@@ -11335,7 +13077,9 @@
    "hh": 29.8,
    "bar": 4.9,
    "sws": 104.6,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 140.5,
+   "atv": 129.2
   },
   {
    "id": 715,
@@ -11348,7 +13092,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 65.3,
+   "atv": null
   },
   {
    "id": 673,
@@ -11361,7 +13107,9 @@
    "hh": 27.8,
    "bar": 5.6,
    "sws": 109,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 154.0,
+   "atv": 148.5
   },
   {
    "id": 727,
@@ -11374,7 +13122,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 121.5,
+   "atv": 112.3
   },
   {
    "id": 703,
@@ -11387,7 +13137,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2277,
@@ -11400,7 +13152,9 @@
    "hh": 17.9,
    "bar": 1.8,
    "sws": 104.8,
-   "spr": 33.7
+   "spr": 33.7,
+   "mtv": 137.4,
+   "atv": 133.3
   },
   {
    "id": 1626,
@@ -11413,7 +13167,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 90.4,
-   "spr": 23.3
+   "spr": 23.3,
+   "mtv": 117.3,
+   "atv": 99.5
   },
   {
    "id": 725,
@@ -11426,7 +13182,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 100.1,
+   "atv": 92.1
   },
   {
    "id": 690,
@@ -11439,7 +13197,9 @@
    "hh": 37.5,
    "bar": 3.8,
    "sws": 112.7,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 137.9,
+   "atv": 127.8
   },
   {
    "id": 682,
@@ -11452,7 +13212,9 @@
    "hh": 17.1,
    "bar": 0,
    "sws": 98.7,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 128.6,
+   "atv": 114.6
   },
   {
    "id": 701,
@@ -11465,7 +13227,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 102.8,
+   "atv": null
   },
   {
    "id": 2191,
@@ -11478,7 +13242,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 692,
@@ -11491,7 +13257,9 @@
    "hh": 33.9,
    "bar": 4.4,
    "sws": 110.1,
-   "spr": 32
+   "spr": 32,
+   "mtv": 144.4,
+   "atv": 132.1
   },
   {
    "id": 688,
@@ -11504,7 +13272,9 @@
    "hh": 38.6,
    "bar": 6.6,
    "sws": 115.4,
-   "spr": 30.7
+   "spr": 30.7,
+   "mtv": 150.3,
+   "atv": 129.6
   },
   {
    "id": 684,
@@ -11517,7 +13287,9 @@
    "hh": 39.3,
    "bar": 6.6,
    "sws": 112,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 141.1,
+   "atv": 117.0
   },
   {
    "id": 2128,
@@ -11530,7 +13302,9 @@
    "hh": 31.6,
    "bar": 3,
    "sws": 110.6,
-   "spr": 31.3
+   "spr": 31.3,
+   "mtv": 148.2,
+   "atv": 109.3
   },
   {
    "id": 721,
@@ -11543,7 +13317,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 92.4,
+   "atv": null
   },
   {
    "id": 2212,
@@ -11556,7 +13332,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2198,
@@ -11569,7 +13347,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 726,
@@ -11582,7 +13362,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2774,
@@ -11595,7 +13377,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2119,
@@ -11608,7 +13392,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 122.0,
+   "atv": 120.2
   },
   {
    "id": 705,
@@ -11621,7 +13407,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 116.0,
+   "atv": null
   },
   {
    "id": 660,
@@ -11634,7 +13422,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 717,
@@ -11647,7 +13437,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 945,
@@ -11660,7 +13452,9 @@
    "hh": 21.4,
    "bar": 0,
    "sws": 104.9,
-   "spr": 31.9
+   "spr": 31.9,
+   "mtv": 145.0,
+   "atv": 129.4
   },
   {
    "id": 2998,
@@ -11673,7 +13467,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 689,
@@ -11686,7 +13482,9 @@
    "hh": 15,
    "bar": 2.5,
    "sws": 105.3,
-   "spr": 30.8
+   "spr": 30.8,
+   "mtv": 126.5,
+   "atv": 115.1
   },
   {
    "id": 657,
@@ -11699,7 +13497,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 702,
@@ -11712,7 +13512,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 713,
@@ -11725,7 +13527,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 50.1,
+   "atv": null
   },
   {
    "id": 2187,
@@ -11738,7 +13542,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 128.1,
+   "atv": null
   },
   {
    "id": 3091,
@@ -11751,7 +13557,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 680,
@@ -11764,7 +13572,9 @@
    "hh": 27.1,
    "bar": 2.3,
    "sws": 105.6,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 144.5,
+   "atv": 134.1
   },
   {
    "id": 2134,
@@ -11777,7 +13587,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3107,
@@ -11790,7 +13602,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 735,
@@ -11803,7 +13617,9 @@
    "hh": null,
    "bar": null,
    "sws": 59.7,
-   "spr": null
+   "spr": null,
+   "mtv": 121.2,
+   "atv": 114.7
   },
   {
    "id": 3145,
@@ -11816,7 +13632,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": 26.8
+   "spr": 26.8,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 694,
@@ -11829,7 +13647,9 @@
    "hh": 14,
    "bar": 0,
    "sws": 101.5,
-   "spr": 31.6
+   "spr": 31.6,
+   "mtv": 128.7,
+   "atv": 121.7
   },
   {
    "id": 722,
@@ -11842,7 +13662,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 56.0,
+   "atv": null
   },
   {
    "id": 716,
@@ -11855,7 +13677,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 662,
@@ -11868,7 +13692,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.6,
+   "atv": null
   },
   {
    "id": 709,
@@ -11881,7 +13707,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 731,
@@ -11894,7 +13722,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 123.1,
+   "atv": null
   },
   {
    "id": 732,
@@ -11907,7 +13737,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 664,
@@ -11920,7 +13752,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 710,
@@ -11933,7 +13767,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 111.4,
+   "atv": null
   },
   {
    "id": 723,
@@ -11946,7 +13782,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.3,
+   "atv": 94.1
   },
   {
    "id": 707,
@@ -11959,7 +13797,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2809,
@@ -11972,7 +13812,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 720,
@@ -11985,7 +13827,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 87.2,
-   "spr": 26.2
+   "spr": 26.2,
+   "mtv": 94.0,
+   "atv": 88.2
   },
   {
    "id": 712,
@@ -11998,7 +13842,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 681,
@@ -12011,7 +13857,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3694,
@@ -12024,7 +13872,9 @@
    "hh": 47.4,
    "bar": 11.6,
    "sws": 116.4,
-   "spr": 30.5
+   "spr": 30.5,
+   "mtv": 114.9,
+   "atv": 113.5
   },
   {
    "id": 3139,
@@ -12037,7 +13887,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 733,
@@ -12050,7 +13902,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 696,
@@ -12063,7 +13917,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 729,
@@ -12076,7 +13932,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 55.8,
+   "atv": null
   },
   {
    "id": 2219,
@@ -12089,7 +13947,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 676,
@@ -12102,7 +13962,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 242,
@@ -12115,7 +13977,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 100.9,
+   "atv": 95.0
   },
   {
    "id": 2270,
@@ -12128,7 +13992,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 728,
@@ -12141,7 +14007,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 101.4,
-   "spr": 29.5
+   "spr": 29.5,
+   "mtv": 117.5,
+   "atv": 113.6
   },
   {
    "id": 675,
@@ -12154,7 +14022,9 @@
    "hh": 28.6,
    "bar": 6.1,
    "sws": 104.8,
-   "spr": 31
+   "spr": 31,
+   "mtv": 151.4,
+   "atv": 140.0
   },
   {
    "id": 706,
@@ -12167,7 +14037,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3011,
@@ -12180,7 +14052,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3080,
@@ -12193,7 +14067,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 668,
@@ -12206,7 +14082,9 @@
    "hh": 40,
    "bar": 12,
    "sws": 115.1,
-   "spr": 30.6
+   "spr": 30.6,
+   "mtv": 137.0,
+   "atv": 128.6
   },
   {
    "id": 734,
@@ -12219,7 +14097,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3049,
@@ -12232,7 +14112,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 719,
@@ -12245,7 +14127,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 112.3,
+   "atv": 105.1
   },
   {
    "id": 656,
@@ -12258,7 +14142,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 697,
@@ -12271,7 +14157,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 113.3,
-   "spr": 29.3
+   "spr": 29.3,
+   "mtv": 121.2,
+   "atv": 112.5
   },
   {
    "id": 3705,
@@ -12284,7 +14172,9 @@
    "hh": null,
    "bar": null,
    "sws": 111.4,
-   "spr": null
+   "spr": null,
+   "mtv": 128.9,
+   "atv": 112.5
   },
   {
    "id": 699,
@@ -12297,7 +14187,9 @@
    "hh": 32,
    "bar": 6.6,
    "sws": 109.1,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 128.4,
+   "atv": 127.5
   },
   {
    "id": 730,
@@ -12310,7 +14202,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2195,
@@ -12323,7 +14217,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2120,
@@ -12336,7 +14232,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2931,
@@ -12349,7 +14247,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 112.8,
+   "atv": 110.2
   },
   {
    "id": 567,
@@ -12362,7 +14262,9 @@
    "hh": 49.6,
    "bar": 17.4,
    "sws": 114.7,
-   "spr": 29.4
+   "spr": 29.4,
+   "mtv": 113.1,
+   "atv": 112.2
   },
   {
    "id": 566,
@@ -12375,7 +14277,9 @@
    "hh": 23,
    "bar": 1.7,
    "sws": 99.9,
-   "spr": 35.1
+   "spr": 35.1,
+   "mtv": 156.6,
+   "atv": 141.6
   },
   {
    "id": 25,
@@ -12388,7 +14292,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 115.7,
+   "atv": 110.9
   },
   {
    "id": 563,
@@ -12401,7 +14307,9 @@
    "hh": 50.6,
    "bar": 13.3,
    "sws": 110.6,
-   "spr": 31.4
+   "spr": 31.4,
+   "mtv": 134.4,
+   "atv": 128.6
   },
   {
    "id": 562,
@@ -12414,7 +14322,9 @@
    "hh": 33.3,
    "bar": 5.3,
    "sws": 105.9,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 121.0,
+   "atv": 101.2
   },
   {
    "id": 1598,
@@ -12427,7 +14337,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 115.4,
+   "atv": null
   },
   {
    "id": 2097,
@@ -12440,7 +14352,9 @@
    "hh": 22.7,
    "bar": 1,
    "sws": 103,
-   "spr": 34.8
+   "spr": 34.8,
+   "mtv": 136.2,
+   "atv": 127.8
   },
   {
    "id": 548,
@@ -12453,7 +14367,9 @@
    "hh": 47.7,
    "bar": 10.3,
    "sws": 107.7,
-   "spr": 31.5
+   "spr": 31.5,
+   "mtv": 147.4,
+   "atv": 137.9
   },
   {
    "id": 575,
@@ -12466,7 +14382,9 @@
    "hh": 32.5,
    "bar": 0,
    "sws": 109.9,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 160.3,
+   "atv": 149.0
   },
   {
    "id": 3695,
@@ -12479,7 +14397,9 @@
    "hh": null,
    "bar": null,
    "sws": 96.4,
-   "spr": null
+   "spr": null,
+   "mtv": 103.0,
+   "atv": 101.7
   },
   {
    "id": 544,
@@ -12492,7 +14412,9 @@
    "hh": 60,
    "bar": 0,
    "sws": 97.5,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 106.4,
+   "atv": 96.7
   },
   {
    "id": 594,
@@ -12505,7 +14427,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 119.1,
+   "atv": 116.0
   },
   {
    "id": 549,
@@ -12518,7 +14442,9 @@
    "hh": 51.1,
    "bar": 11.8,
    "sws": 117.8,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 155.8,
+   "atv": 116.4
   },
   {
    "id": 554,
@@ -12531,7 +14457,9 @@
    "hh": 49.9,
    "bar": 12.4,
    "sws": 108.1,
-   "spr": 31.2
+   "spr": 31.2,
+   "mtv": 142.9,
+   "atv": 136.5
   },
   {
    "id": 572,
@@ -12544,7 +14472,9 @@
    "hh": 22.2,
    "bar": 0,
    "sws": 99.8,
-   "spr": 31.8
+   "spr": 31.8,
+   "mtv": 143.1,
+   "atv": 135.7
   },
   {
    "id": 612,
@@ -12557,7 +14487,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.9,
+   "atv": null
   },
   {
    "id": 569,
@@ -12570,7 +14502,9 @@
    "hh": 20.4,
    "bar": 0.6,
    "sws": 104,
-   "spr": 30.3
+   "spr": 30.3,
+   "mtv": 126.3,
+   "atv": 122.1
   },
   {
    "id": 564,
@@ -12583,7 +14517,9 @@
    "hh": 23.3,
    "bar": 1.3,
    "sws": 105.4,
-   "spr": 33.6
+   "spr": 33.6,
+   "mtv": 144.4,
+   "atv": 123.0
   },
   {
    "id": 4468,
@@ -12596,7 +14532,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2242,
@@ -12609,7 +14547,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2030,
@@ -12622,7 +14562,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 552,
@@ -12635,7 +14577,9 @@
    "hh": 43.3,
    "bar": 9.6,
    "sws": 115.9,
-   "spr": 32.3
+   "spr": 32.3,
+   "mtv": 147.6,
+   "atv": 137.0
   },
   {
    "id": 2033,
@@ -12648,7 +14592,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2006,
@@ -12661,7 +14607,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 601,
@@ -12674,7 +14622,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 553,
@@ -12687,7 +14637,9 @@
    "hh": 28.9,
    "bar": 0,
    "sws": 102.2,
-   "spr": 29.8
+   "spr": 29.8,
+   "mtv": 110.9,
+   "atv": 98.3
   },
   {
    "id": 2038,
@@ -12700,7 +14652,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 583,
@@ -12713,7 +14667,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 129.6,
+   "atv": 120.9
   },
   {
    "id": 2207,
@@ -12726,7 +14682,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2276,
@@ -12739,7 +14697,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 546,
@@ -12752,7 +14712,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 588,
@@ -12765,7 +14727,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2249,
@@ -12778,7 +14742,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 579,
@@ -12791,7 +14757,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2188,
@@ -12804,7 +14772,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2014,
@@ -12817,7 +14787,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2104,
@@ -12830,7 +14802,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 137,
@@ -12843,7 +14817,9 @@
    "hh": 15.9,
    "bar": 1.7,
    "sws": 108.6,
-   "spr": 31
+   "spr": 31,
+   "mtv": 131.3,
+   "atv": 127.1
   },
   {
    "id": 57,
@@ -12856,7 +14832,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 581,
@@ -12869,7 +14847,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3688,
@@ -12882,7 +14862,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2281,
@@ -12895,7 +14877,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2163,
@@ -12908,7 +14892,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 574,
@@ -12921,7 +14907,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 107.7,
+   "atv": null
   },
   {
    "id": 2011,
@@ -12934,7 +14922,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2054,
@@ -12947,7 +14937,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2231,
@@ -12960,7 +14952,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 468,
@@ -12973,7 +14967,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 85.1,
+   "atv": null
   },
   {
    "id": 2060,
@@ -12986,7 +14982,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3696,
@@ -12999,7 +14997,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 599,
@@ -13012,7 +15012,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 76.1,
+   "atv": null
   },
   {
    "id": 585,
@@ -13025,7 +15027,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 114.3,
+   "atv": 104.6
   },
   {
    "id": 2026,
@@ -13038,7 +15042,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3050,
@@ -13051,7 +15057,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 590,
@@ -13064,7 +15072,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 49.1,
+   "atv": null
   },
   {
    "id": 545,
@@ -13077,7 +15087,9 @@
    "hh": 28.1,
    "bar": 9.4,
    "sws": 108.1,
-   "spr": 32.8
+   "spr": 32.8,
+   "mtv": 149.3,
+   "atv": 143.1
   },
   {
    "id": 580,
@@ -13090,7 +15102,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 105.4,
+   "atv": null
   },
   {
    "id": 610,
@@ -13103,7 +15117,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 20.7
+   "spr": 20.7,
+   "mtv": 121.8,
+   "atv": 114.7
   },
   {
    "id": 38,
@@ -13116,7 +15132,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 76.8,
+   "atv": null
   },
   {
    "id": 2196,
@@ -13129,7 +15147,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2051,
@@ -13142,7 +15162,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 59.2,
+   "atv": null
   },
   {
    "id": 557,
@@ -13155,7 +15177,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 112.5,
-   "spr": 31.1
+   "spr": 31.1,
+   "mtv": 137.3,
+   "atv": 109.8
   },
   {
    "id": 602,
@@ -13168,7 +15192,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 60.2,
+   "atv": null
   },
   {
    "id": 613,
@@ -13181,7 +15207,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 104.3,
-   "spr": 28.2
+   "spr": 28.2,
+   "mtv": 122.6,
+   "atv": 120.5
   },
   {
    "id": 603,
@@ -13194,7 +15222,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2053,
@@ -13207,7 +15237,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2021,
@@ -13220,7 +15252,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2172,
@@ -13233,7 +15267,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3101,
@@ -13246,7 +15282,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2951,
@@ -13259,7 +15297,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2164,
@@ -13272,7 +15312,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 596,
@@ -13285,7 +15327,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2066,
@@ -13298,7 +15342,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2034,
@@ -13311,7 +15357,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2260,
@@ -13324,7 +15372,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3039,
@@ -13337,7 +15387,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2229,
@@ -13350,7 +15402,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2077,
@@ -13363,7 +15417,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 606,
@@ -13376,7 +15432,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2264,
@@ -13389,7 +15447,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 571,
@@ -13402,7 +15462,9 @@
    "hh": 42.9,
    "bar": 0,
    "sws": 116.4,
-   "spr": 32.1
+   "spr": 32.1,
+   "mtv": 118.0,
+   "atv": 97.7
   },
   {
    "id": 578,
@@ -13415,7 +15477,9 @@
    "hh": 23.1,
    "bar": 7.7,
    "sws": 100.4,
-   "spr": 29.6
+   "spr": 29.6,
+   "mtv": 106.9,
+   "atv": 103.8
   },
   {
    "id": 573,
@@ -13428,7 +15492,9 @@
    "hh": 29.2,
    "bar": 0,
    "sws": 107.3,
-   "spr": 32.4
+   "spr": 32.4,
+   "mtv": 132.0,
+   "atv": 129.6
   },
   {
    "id": 3085,
@@ -13441,7 +15507,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2261,
@@ -13454,7 +15522,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 582,
@@ -13467,7 +15537,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 73.9,
+   "atv": null
   },
   {
    "id": 2240,
@@ -13480,7 +15552,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2010,
@@ -13493,7 +15567,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2820,
@@ -13506,7 +15582,9 @@
    "hh": 100,
    "bar": 50,
    "sws": 112.8,
-   "spr": 28.1
+   "spr": 28.1,
+   "mtv": 93.2,
+   "atv": 84.5
   },
   {
    "id": 595,
@@ -13519,7 +15597,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 26.4
+   "spr": 26.4,
+   "mtv": 127.8,
+   "atv": 123.9
   },
   {
    "id": 592,
@@ -13532,7 +15612,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 103.8,
+   "atv": null
   },
   {
    "id": 2039,
@@ -13545,7 +15627,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3012,
@@ -13558,7 +15642,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2294,
@@ -13571,7 +15657,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2352,
@@ -13584,7 +15672,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 112.3,
+   "atv": 111.4
   },
   {
    "id": 593,
@@ -13597,7 +15687,9 @@
    "hh": 0,
    "bar": 0,
    "sws": null,
-   "spr": 23.8
+   "spr": 23.8,
+   "mtv": 116.5,
+   "atv": 105.3
   },
   {
    "id": 2160,
@@ -13610,7 +15702,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2167,
@@ -13623,7 +15717,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2041,
@@ -13636,7 +15732,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3056,
@@ -13649,7 +15747,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 3687,
@@ -13662,7 +15762,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 133.9,
+   "atv": null
   },
   {
    "id": 556,
@@ -13675,7 +15777,9 @@
    "hh": 44.3,
    "bar": 10.1,
    "sws": 115.9,
-   "spr": 33.3
+   "spr": 33.3,
+   "mtv": 151.3,
+   "atv": 139.4
   },
   {
    "id": 2008,
@@ -13688,7 +15792,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 587,
@@ -13701,7 +15807,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2025,
@@ -13714,7 +15822,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 591,
@@ -13727,7 +15837,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 48.6,
+   "atv": null
   },
   {
    "id": 547,
@@ -13740,7 +15852,9 @@
    "hh": 34.6,
    "bar": 0,
    "sws": 118.6,
-   "spr": 32.7
+   "spr": 32.7,
+   "mtv": 151.9,
+   "atv": 148.1
   },
   {
    "id": 2206,
@@ -13753,7 +15867,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2081,
@@ -13766,7 +15882,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 570,
@@ -13779,7 +15897,9 @@
    "hh": 20.5,
    "bar": 2.4,
    "sws": 108,
-   "spr": 30.4
+   "spr": 30.4,
+   "mtv": 137.4,
+   "atv": 129.2
   },
   {
    "id": 597,
@@ -13792,7 +15912,9 @@
    "hh": 0,
    "bar": 0,
    "sws": 101.5,
-   "spr": 30.2
+   "spr": 30.2,
+   "mtv": 113.0,
+   "atv": 105.7
   },
   {
    "id": 107,
@@ -13805,7 +15927,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": 111.4,
+   "atv": 111.0
   },
   {
    "id": 2073,
@@ -13818,7 +15942,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2050,
@@ -13831,7 +15957,9 @@
    "hh": 50,
    "bar": 9.5,
    "sws": 107.3,
-   "spr": 31.7
+   "spr": 31.7,
+   "mtv": 156.3,
+   "atv": 153.7
   },
   {
    "id": 2059,
@@ -13844,7 +15972,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 2926,
@@ -13857,7 +15987,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   },
   {
    "id": 576,
@@ -13870,7 +16002,9 @@
    "hh": null,
    "bar": null,
    "sws": null,
-   "spr": null
+   "spr": null,
+   "mtv": null,
+   "atv": null
   }
  ]
 }

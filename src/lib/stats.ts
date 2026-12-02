@@ -151,6 +151,7 @@ export function batValues(b: Counts, lg: League, league: string, tr?: TrackingRo
     pullp: div(n(b, 'pl'), balls), centp: div(n(b, 'ce'), balls), oppop: div(n(b, 'op'), balls),
     gidp: n(b, 'gidp'), ifh: n(b, 'ifh'),
     ev: tr?.ev ?? null, la: tr?.la ?? null, hh: tr?.hh ?? null, bar: tr?.bar ?? null, sws: tr?.sws ?? null, spr: tr?.spr ?? null,
+    mtv: tr?.mtv ?? null, atv: tr?.atv ?? null,
   }
 }
 
@@ -296,6 +297,8 @@ export const STATS: StatDef[] = [
   S('bat', 'Tracking', 'bar', 'Barrel%', 'Barrel rate', 'pct', 'Share of batted balls with the ideal combination of exit velocity and launch angle.', { better: 'high', rail: true, mlb: 'Savant’s Barrel%, per NPB+’s definition.' }),
   S('bat', 'Tracking', 'sws', 'Swing', 'Average swing speed', 'velo', 'Average bat speed on swings, from the Hawk-Eye tracking system.', { better: 'high', rail: true, mlb: 'Comparable to Savant’s average swing speed, which MLB has tracked since 2024.' }),
   S('bat', 'Tracking', 'spr', 'MaxSprint', 'Max sprint speed', 'dec1', 'Fastest top speed Hawk-Eye recorded for the player, in km/h. It is a single best sprint, not an average, so it reads a point or two hotter than a sustained-speed metric; mid-30s is elite.', { better: 'high', rail: true, mlb: 'Savant’s Sprint Speed is feet per second averaged over a player’s best runs (30 ft/s ≈ 33 km/h is elite); this is the single fastest recorded sprint, in km/h.' }),
+  S('bat', 'Tracking', 'mtv', 'MaxThrow', 'Max throw velocity', 'velo', 'Fastest ball speed Hawk-Eye recorded on the player’s throws in the field, in km/h. Season-wide: the feed does not split throws by position. Pitches are measured separately, so a pitcher’s throwing arm and his pitching velocity are different numbers. One hard relay can set the max, so read it next to the average.', { better: 'high', rail: true, mlb: 'MLB Statcast publishes fielder arm strength from tracked throws; this is the single hardest throw, not an average of a fielder’s top throws.' }),
+  S('bat', 'Tracking', 'atv', 'AvgThrow', 'Average throw velocity', 'velo', 'Average ball speed on the player’s tracked throws in the field, in km/h. Season-wide: the feed does not split throws by position. Steadier than the max because one relay cannot carry it; outfielders usually sit at the top.', { better: 'high', rail: true, mlb: 'The closest MLB comparison is Statcast’s average arm strength, though the throw classification and minimum sample are NPB+’s own.' }),
 
   // ----- running -----
   S('run', 'Stolen bases', 'sb', 'SB', 'Stolen bases', 'int', 'Stolen bases, counted from play-by-play.', { better: 'high' }),
