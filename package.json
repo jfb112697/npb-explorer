@@ -12,7 +12,10 @@
     "data:names": "node scripts/names.mjs",
     "data:tracking": "node scripts/tracking.mjs",
     "data:build": "node scripts/build-data.mjs",
-    "data": "npm run data:fetch && npm run data:names && npm run data:build"
+    "data:mlb": "node scripts/fetch-mlb.mjs",
+    "data:comps": "node --experimental-strip-types scripts/build-comps.mjs",
+    "data": "npm run data:fetch && npm run data:names && npm run data:build && npm run data:mlb && npm run data:comps",
+    "deploy": "cf deploy"
   },
   "dependencies": {
     "react": "^19.2.8",
@@ -20,10 +23,12 @@
     "react-router-dom": "^7.18.4"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "beta",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "@vitejs/plugin-react": "^6.1.1",
+    "cf": "^1.0.0-beta.21",
     "csv-parse": "^7.0.3",
     "oxlint": "^1.81.0",
     "typescript": "~6.0.2",

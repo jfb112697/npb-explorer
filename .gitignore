@@ -30,3 +30,11 @@ dist-ssr
 public/data
 
 .worktrees
+
+# wrangler files
+.wrangler
+.cloudflare
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
