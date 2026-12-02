@@ -1,5 +1,6 @@
-# Rebuilds the data from the Nippon Baseball Data Repository and publishes the site to
-# GitHub Pages: on every push to main, once a day during the season, and on demand.
+# Rebuilds the data from the Nippon Baseball Data Repository and deploys the site to the
+# Cloudflare Worker: on every push to main, once a day during the season, and on demand.
+# Needs the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets.
 name: Build data and deploy
 
 on:
@@ -11,16 +12,16 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: deploy
   cancel-in-progress: true
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
+    env:
+      CF_SEND_TELEMETRY: 'false'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -42,18 +43,9 @@ jobs:
       - run: npm run data:build
       - run: npm run data:mlb
       - run: npm run data:comps
-      - run: npx tsc -b && npx vite build --base "/${{ github.event.repository.name }}/"
-      # GitHub Pages has no rewrite rules; serving the app as the 404 page makes deep links work.
-      - run: cp dist/index.html dist/404.html
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - run: npx tsc -b
+      - run: npx cf build
+      - run: npx cf deploy --prebuilt --mode production
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

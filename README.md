@@ -29,13 +29,15 @@ completed source responses are cached locally to make later builds incremental.
 
 The full command is equivalent to `data:fetch && data:names && data:build && data:mlb && data:comps`.
 Run `data:tracking` separately when the committed tracking aggregates need refreshing. `npm run build`
-then produces a fully static `dist/`. `public/_redirects` sends every path to `index.html` for hosts
-that honor it (Cloudflare Pages, Netlify).
+then builds the static site as a Cloudflare Worker with static assets. `cloudflare.config.ts` serves
+`index.html` for unknown paths, so deep links work (and a missing data file comes back as HTML).
 
 ## Deployment
 
 `.github/workflows/deploy.yml` rebuilds the NPB data, fetches MLB inputs, generates comps, and
-publishes to GitHub Pages on every push to `main`, once a day, and on demand. The Actions cache
+deploys the Cloudflare Worker (`npx cf deploy`) on every push to `main`, once a day, and on demand.
+It needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. `npm run deploy`
+deploys from a local checkout; run `npm run data` first so `public/data` includes the comps. The Actions cache
 includes both `.cache/raw` and `.cache/mlb`. It does not run `data:names` or `data:tracking`: run
 those locally and commit `data/names.json` or `data/tracking-<year>.json` when they need updates.
 The deployed browser app reads only static JSON; it does not call MLB services live.
